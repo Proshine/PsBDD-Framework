@@ -195,6 +195,14 @@ dcc32 -B -Q -NSSystem;Winapi;Vcl;Vcl.Imaging -U"<Studio>\lib\win32\release;<FNC>
 PsBDDTMSPDFTestRunner.exe
 ```
 
+## Acknowledgements
+
+The approach behind PsBDD and the projects built with it comes from
+[*Delphi Quality-Driven Development: A practical guide to testing and writing
+testable code*](https://dalija.prasnikar.info/) by Dalija Prasnikar and Neven
+Prasnikar Jr. (2025). The book covers development for teams of every size;
+PsBDD is one developer's attempt to apply its practices to a solo workflow.
+
 ## License
 
 PsBDD is released under the [MIT License](LICENSE.md).

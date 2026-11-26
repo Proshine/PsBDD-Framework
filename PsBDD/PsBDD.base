@@ -1,0 +1,15 @@
+views:
+  - type: table
+    name: View
+  - type: kanban
+    name: PsBDD
+    filters:
+      and:
+        - file.folder == "KanBan"
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - priority
+      - completed
