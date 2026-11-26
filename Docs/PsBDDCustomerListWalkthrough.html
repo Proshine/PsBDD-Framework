@@ -724,6 +724,7 @@ begin
             <li>One scenario per test method, held in a local <code>Scenario: IPsBDDScenario</code>. The status is written when the variable is released at <code>end;</code>.</li>
             <li><code>Then</code> and <code>And</code> are reserved words, so write <code>.&amp;Then</code> and <code>.&amp;And</code>. <code>.But</code> needs no <code>&amp;</code>.</li>
             <li>Need cleanup? Call <code>.Teardown(...)</code> first, before <code>.Given</code>.</li>
+            <li>To say why the scenario matters, pass a description after the title: <code>BeginScenario('...', 'After I search, I want to see the customer.')</code>. It is written under the scenario heading.</li>
             <li>To keep a technical scenario out of the business document, pass audiences: <code>BeginScenario('...', [auTester])</code>.</li>
           </ul>
         </div>

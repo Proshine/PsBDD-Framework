@@ -82,6 +82,8 @@ registrations needed to make it true belong in the unit tests below it.
   step fails.
 * **Requirements:** a feature can carry a title, a story, a life-cycle status and
   the requirement it satisfies (`REQ#014`).
+* **Scenario descriptions:** a sentence under each scenario's title saying why
+  anyone wants it, in your own words.
 * **Combined documents:** every feature in one file, with numbered headings and
   a table of contents. HTML has light and dark themes and prints cleanly.
 * **Run history:** append each run, overwrite, or archive the previous document
@@ -167,8 +169,8 @@ Source/                      the framework (four units)
 AddOns/TMSPDF/Source/        optional PDF conversion (TMS FNC Core)
 Docs/                        developer guide, walkthrough and UML diagrams
 Docs/Samples/                sample output, and the preamble used for it
-Tests/                       the framework's own tests (92, console runner)
-AddOns/TMSPDF/Tests/         the PDF add-on's tests (14)
+Tests/                       the framework's own tests (99, console runner)
+AddOns/TMSPDF/Tests/         the PDF add-on's tests (15)
 Demos/ConverterRefactor/     the demo application and its tests
 ```
 

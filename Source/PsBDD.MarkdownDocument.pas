@@ -162,7 +162,7 @@ type
     procedure WriteFeature(const ATitle, ADescription: string;
       AStatus: TPsBDDFeatureStatus);
     procedure WriteRequirement(const AReference, AText: string);
-    procedure WriteScenario(const ATitle: string);
+    procedure WriteScenario(const ATitle: string; const ADescription: string = '');
     procedure WriteStep(AKind: TPsBDDStepKind; const ADescription: string);
     procedure WriteScenarioStatus(AStatus: TPsBDDScenarioStatus;
       const AMessage: string);
@@ -563,7 +563,7 @@ begin
   FLines.Add('');
 end;
 
-procedure TPsBDDMarkdownDocument.WriteScenario(const ATitle: string);
+procedure TPsBDDMarkdownDocument.WriteScenario(const ATitle, ADescription: string);
 var
   LIndent, LHeading: string;
 begin
@@ -577,6 +577,12 @@ begin
   EnsureBlankLine;
   AddText(SCENARIO_LEVEL + LHeading);
   FLines.Add('');
+  // A paragraph of its own, left out when there is no description
+  if Trim(ADescription) <> '' then
+  begin
+    AddText(MarkdownText(ADescription));
+    FLines.Add('');
+  end;
 end;
 
 procedure TPsBDDMarkdownDocument.WriteStep(AKind: TPsBDDStepKind;

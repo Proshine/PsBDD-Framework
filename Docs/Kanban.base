@@ -1,0 +1,42 @@
+views:
+  - type: table
+    name: View
+  - type: kanban-view
+    name: Kanban
+    filters:
+      and:
+        - file.folder == "KanBan"
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: completed
+        direction: DESC
+      - property: priority
+        direction: ASC
+    columnOrders:
+      file.file:
+        - KanBan/Create VP model and diagrams.md
+        - KanBan/Move interfaces to interface unit.md
+        - KanBan/Scenarios output a description as well as a title.md
+        - Kanban.base
+        - Powerpoint/PP.md
+        - PsBDDCustomerListWalkthrough.html
+        - PsBDDSimpleTestUML.html
+        - Samples/CustomerListExample.html
+        - Samples/CustomerListExample.md
+        - Samples/CustomerListExample.pdf
+        - Samples/CustomerListPreamble.html
+        - Samples/CustomerListPreamble.md
+        - UserGuide.md
+      note.status:
+        - Backlog
+        - In Review
+    cardOrders:
+      file.file: {}
+      note.status: {}
+    columnColors:
+      file.file: {}
+      note.status:
+        In Review: orange
+        Backlog: red
+    groupByProperty: note.status

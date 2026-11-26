@@ -102,7 +102,9 @@ type
     procedure WriteFeature;
     procedure WriteRequirement;
     function BeginScenario(const ATitle: string;
-      AAudiences: TPsBDDAudiences = []): IPsBDDScenarioDocumentWriter;
+      AAudiences: TPsBDDAudiences = []): IPsBDDScenarioDocumentWriter; overload;
+    function BeginScenario(const ATitle, ADescription: string;
+      AAudiences: TPsBDDAudiences = []): IPsBDDScenarioDocumentWriter; overload;
 
     property Title: string read GetTitle write SetTitle;
     property Description: string read GetDescription write SetDescription;
@@ -287,6 +289,12 @@ end;
 
 function TPsBDDFeatureDocumentWriter.BeginScenario(const ATitle: string;
   AAudiences: TPsBDDAudiences): IPsBDDScenarioDocumentWriter;
+begin
+  Result := BeginScenario(ATitle, '', AAudiences);
+end;
+
+function TPsBDDFeatureDocumentWriter.BeginScenario(const ATitle,
+  ADescription: string; AAudiences: TPsBDDAudiences): IPsBDDScenarioDocumentWriter;
 var
   LDocuments: TArray<IPsBDDDocument>;
   LDocument: IPsBDDDocument;
@@ -297,7 +305,7 @@ begin
 
   LDocuments := DocumentsFor(AAudiences);
   for LDocument in LDocuments do
-    LDocument.WriteScenario(ATitle);
+    LDocument.WriteScenario(ATitle, ADescription);
   Result := TPsBDDScenarioDocumentWriter.Create(LDocuments);
 end;
 

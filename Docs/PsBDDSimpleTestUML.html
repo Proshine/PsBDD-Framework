@@ -379,7 +379,7 @@ end;</code></pre>
     act('a9', 4, 910, ['Add Feature 1, story,', 'REQ#014 and TOC entry', '(in memory only)']);
     dia('m2', 285, 985);
     act('a10', 1, 1055, ['Run a [Test] method', '(one per scenario)']);
-    act('a11', 2, 1055, ['BeginScenario(title)']);
+    act('a11', 2, 1055, ['BeginScenario(title,', 'description)']);
     act('a12', 3, 1055, ['Pick documents; create', 'the scenario writer']);
     act('a13', 4, 1130, ['Add Scenario 1 heading', 'and TOC entry']);
     act('a14', 2, 1205, ['TPsBDDScenario.Create', '(scenario writer)']);
@@ -531,8 +531,8 @@ end;</code></pre>
       ['fix', 'fw', 'WriteRequirement', 'call'],
       ['fw', 'md', "WriteRequirement('REQ#014', text)", 'call'],
       ['runner', 'fix', 'CustomerIsFoundInTheList', 'call', 34],
-      ['fix', 'fw', "BeginScenario(title)", 'call'],
-      ['fw', 'md', 'WriteScenario(title)', 'call'],
+      ['fix', 'fw', "BeginScenario(title, description)", 'call'],
+      ['fw', 'md', 'WriteScenario(title, description)', 'call'],
       ['fw', 'sw', 'Create(documents)', 'create', 14],
       ['fw', 'fix', 'scenario writer', 'ret', 14],
       ['fix', 'sc', 'Create(scenario writer)', 'create', 6],

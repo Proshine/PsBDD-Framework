@@ -91,6 +91,10 @@ type
     [Test]
     procedure StandAlone_WritesScenarioStepsAndStatus;
     [Test]
+    procedure ScenarioDescription_IsWrittenBelowTheHeading;
+    [Test]
+    procedure BlankScenarioDescription_WritesNothing;
+    [Test]
     procedure FailedStatus_IncludesTheEscapedMessage;
     [Test]
     procedure Requirement_WithAndWithoutReference;
@@ -106,6 +110,8 @@ type
     procedure NewDocument_HasNumberedHeadingsAndTableOfContents;
     [Test]
     procedure SecondRun_ContinuesTheNumbersAndTheTableOfContents;
+    [Test]
+    procedure ScenarioDescriptions_StayOutOfTheTableOfContents;
     [Test]
     procedure PageWithoutMarkers_GetsThemInItsBody;
     [Test]
@@ -390,6 +396,52 @@ begin
     CONTENT_END]);
 end;
 
+procedure TPsBDDHTMLDocumentTests.ScenarioDescription_IsWrittenBelowTheHeading;
+var
+  Document: IPsBDDDocument;
+begin
+  // Arrange
+  Document := NewDocument(DOCUMENT_NAME, True);
+  Document.Open;
+
+  // Act
+  Document.WriteScenario('Customer is found',
+    'After I search, I want to see <matching> customers & their details.');
+  Document.WriteStep(skGiven, 'a customer list');
+  Document.WriteScenarioStatus(ssPassed, '');
+  Document.Close;
+
+  // Assert: the paragraph style of the feature description, escaped as HTML
+  ExpectBody(DOCUMENT_NAME, [
+    '<h2>Scenario: Customer is found</h2>',
+    '<p class="description">After I search, I want to see &lt;matching&gt; customers &amp; their details.</p>',
+    '<p class="step"><strong>Given</strong> a customer list</p>',
+    '<p class="status passed"><strong>Status:</strong> Passed</p>',
+    CONTENT_END]);
+end;
+
+procedure TPsBDDHTMLDocumentTests.BlankScenarioDescription_WritesNothing;
+var
+  Document: IPsBDDDocument;
+begin
+  // Arrange
+  Document := NewDocument(DOCUMENT_NAME, True);
+  Document.Open;
+
+  // Act: no description, an empty one and one of spaces
+  Document.WriteScenario('None');
+  Document.WriteScenario('Empty', '');
+  Document.WriteScenario('Spaces', '   ');
+  Document.Close;
+
+  // Assert: only the headings, as before descriptions existed
+  ExpectBody(DOCUMENT_NAME, [
+    '<h2>Scenario: None</h2>',
+    '<h2>Scenario: Empty</h2>',
+    '<h2>Scenario: Spaces</h2>',
+    CONTENT_END]);
+end;
+
 procedure TPsBDDHTMLDocumentTests.FailedStatus_IncludesTheEscapedMessage;
 var
   Document: IPsBDDDocument;
@@ -555,6 +607,51 @@ begin
     '<h2 id="scenario-3">Scenario 3: Customer is found in the list</h2>',
     CONTENT_END]),
     string.Join(sLineBreak, Copy(LBody, Length(LBody) - 6, 6)));
+end;
+
+procedure TPsBDDHTMLDocumentTests.ScenarioDescriptions_StayOutOfTheTableOfContents;
+var
+  Document: IPsBDDDocument;
+  LBody: TArray<string>;
+begin
+  // Arrange: a first run with a described scenario
+  Document := NewDocument(DOCUMENT_NAME, False);
+  Document.Open;
+  Document.WriteFeature('Customer list', '', fsImplemented);
+  Document.WriteScenario('Customer is found', 'First run.');
+  Document.Close;
+
+  // Act: a second run, a new document object on the same file
+  Document := NewDocument(DOCUMENT_NAME, False);
+  Document.Open;
+  Document.WriteFeature('Customer list', '', fsImplemented);
+  Document.WriteScenario('Customer is found again', 'Second run.');
+  Document.Close;
+
+  // Assert: the contents list the titles only, and the numbers continue
+  LBody := BodyLines(DOCUMENT_NAME);
+  Assert.AreEqual(string.Join(sLineBreak, [
+    '<!-- BDD-TOC-START -->',
+    '<nav class="toc">',
+    '<h2>Table of Contents</h2>',
+    '<ul>',
+    '<li class="feature"><a href="#feature-1">Feature 1: Customer list</a></li>',
+    '<li class="scenario"><a href="#scenario-1">Scenario 1: Customer is found</a></li>',
+    '<li class="feature"><a href="#feature-2">Feature 2: Customer list</a></li>',
+    '<li class="scenario"><a href="#scenario-2">Scenario 2: Customer is found again</a></li>',
+    '</ul>',
+    '</nav>',
+    '<!-- BDD-TOC-END -->']),
+    string.Join(sLineBreak, Copy(LBody, 0, 11)));
+
+  // The first run's description is kept, the second is added below its heading
+  Assert.Contains(string.Join(sLineBreak, LBody),
+    '<p class="description">First run.</p>');
+  Assert.AreEqual(string.Join(sLineBreak, [
+    '<h2 id="scenario-2">Scenario 2: Customer is found again</h2>',
+    '<p class="description">Second run.</p>',
+    CONTENT_END]),
+    string.Join(sLineBreak, Copy(LBody, Length(LBody) - 3, 3)));
 end;
 
 procedure TPsBDDHTMLDocumentTests.PageWithoutMarkers_GetsThemInItsBody;

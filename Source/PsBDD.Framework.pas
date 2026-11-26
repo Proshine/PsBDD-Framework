@@ -371,7 +371,11 @@ type
     procedure WriteFeature(const ATitle, ADescription: string;
       AStatus: TPsBDDFeatureStatus);
     procedure WriteRequirement(const AReference, AText: string);
-    procedure WriteScenario(const ATitle: string);
+    /// <summary>
+    ///   Writes the scenario heading, then its description (the reason for the
+    ///   scenario, in the user's words) when there is one.
+    /// </summary>
+    procedure WriteScenario(const ATitle: string; const ADescription: string = '');
     procedure WriteStep(AKind: TPsBDDStepKind; const ADescription: string);
     procedure WriteScenarioStatus(AStatus: TPsBDDScenarioStatus;
       const AMessage: string);
@@ -456,7 +460,23 @@ type
     ///   Audiences of the feature.
     /// </param>
     function BeginScenario(const ATitle: string;
-      AAudiences: TPsBDDAudiences = []): IPsBDDScenarioDocumentWriter;
+      AAudiences: TPsBDDAudiences = []): IPsBDDScenarioDocumentWriter; overload;
+
+    /// <summary>
+    ///   Writes the scenario heading and its description, and returns the
+    ///   writer for its steps.
+    /// </summary>
+    /// <param name="ATitle">The scenario title.</param>
+    /// <param name="ADescription">
+    ///   Why the scenario matters, in the user's words. Left out of the
+    ///   documents when blank.
+    /// </param>
+    /// <param name="AAudiences">
+    ///   The audiences the scenario applies to. An empty set uses the
+    ///   Audiences of the feature.
+    /// </param>
+    function BeginScenario(const ATitle, ADescription: string;
+      AAudiences: TPsBDDAudiences = []): IPsBDDScenarioDocumentWriter; overload;
 
     /// <summary>The feature title.</summary>
     property Title: string read GetTitle write SetTitle;

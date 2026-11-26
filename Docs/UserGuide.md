@@ -261,6 +261,37 @@ what has to exist for this to be true? The answers become your development tasks
 and your unit tests. The scenario records what the feature must do, and the unit
 tests prove how you made it happen.
 
+### Say why in the scenario's description
+
+A title says what the scenario does. It doesn't say why anyone wants it, and
+after a few days away the steps alone may not remind you. Give the scenario a
+description, in your own voice, as the second argument of `BeginScenario`:
+
+```pascal
+const
+  CUSTOMER_FOUND_DESCRIPTION =
+    'After I search, I want to see the matching customer.';
+
+Scenario := TPsBDDScenario.Create(
+  FFeatureWriter.BeginScenario('Customer is found', CUSTOMER_FOUND_DESCRIPTION));
+```
+
+It is written as a paragraph under the scenario heading:
+
+```markdown
+## Scenario: Customer is found
+
+After I search, I want to see the matching customer.
+
+* **Given** a customer list
+```
+
+The description goes to Markdown, HTML and the PDF, to the documents the
+scenario's audiences reach. The table of contents lists the title only. It is
+optional: a blank description writes nothing, and `BeginScenario(Title)` works
+as before. Audiences follow the description:
+`BeginScenario(Title, Description, [auTester])`.
+
 ### Deciding what to fake
 
 A scenario can run anything from the whole application to just the form, so each
@@ -1130,6 +1161,7 @@ Create with `TPsBDDFeatureDocumentWriter.Create`.
 | `WriteFeature` | Writes title, run time, status and description |
 | `WriteRequirement` | Writes the requirement |
 | `BeginScenario(Title, [Audiences])` | Writes the scenario heading and returns its writer, for `TPsBDDScenario.Create` |
+| `BeginScenario(Title, Description, [Audiences])` | The same, with a description written as a paragraph under the heading. Blank writes nothing. |
 | `Close` | Saves and closes every document. Safe to call twice. |
 
 ### `IPsBDDScenario`
@@ -1190,7 +1222,9 @@ only exists to reject `nil` when compiling. You never use it yourself.
 To write another format while the tests run, implement `IPsBDDDocument` (in
 `PsBDD.Framework`) and add your document with `AddDocument`, the same way as
 the Markdown and HTML documents. `TPsBDDHTMLDocument` and
-`TPsBDDMarkdownDocument` are the examples to follow.
+`TPsBDDMarkdownDocument` are the examples to follow. Its
+`WriteScenario(Title, Description)` should write the description under the
+heading when it isn't blank.
 A document that collects many features should call
 `TPsBDDRun.BeginDocument(Path)` in its `Open`, before it loads the existing
 file, so it follows `RunStart` too, and `TPsBDDRun.PreambleFor(Path)` when it

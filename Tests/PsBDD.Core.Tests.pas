@@ -134,6 +134,8 @@ type
     [Test]
     procedure BeginScenario_WithAudiences_OverridesTheFeatureAudiences;
     [Test]
+    procedure BeginScenario_WithDescription_WritesItToTheDocumentsOfTheScenario;
+    [Test]
     procedure ScenarioSteps_GoOnlyToTheDocumentsOfTheScenario;
     [Test]
     procedure DocumentsWithTheSameAudience_BothReceiveTheWrites;
@@ -184,7 +186,7 @@ type
     procedure WriteFeature(const ATitle, ADescription: string;
       AStatus: TPsBDDFeatureStatus);
     procedure WriteRequirement(const AReference, AText: string);
-    procedure WriteScenario(const ATitle: string);
+    procedure WriteScenario(const ATitle, ADescription: string);
     procedure WriteStep(AKind: TPsBDDStepKind; const ADescription: string);
     procedure WriteScenarioStatus(AStatus: TPsBDDScenarioStatus;
       const AMessage: string);
@@ -283,9 +285,13 @@ begin
   Add('Requirement ' + AReference);
 end;
 
-procedure TFakeDocument.WriteScenario(const ATitle: string);
+procedure TFakeDocument.WriteScenario(const ATitle, ADescription: string);
 begin
   Add('Scenario ' + ATitle);
+  // Logged only when there is one, so a scenario without a description
+  // logs exactly what it did before descriptions existed
+  if ADescription <> '' then
+    Add('Description ' + ADescription);
 end;
 
 procedure TFakeDocument.WriteStep(AKind: TPsBDDStepKind;
@@ -688,6 +694,26 @@ begin
   ExpectLog([
     'Developer Scenario Customer is found',
     'Tester Scenario Customer is found']);
+end;
+
+procedure TPsBDDFeatureDocumentWriterTests.BeginScenario_WithDescription_WritesItToTheDocumentsOfTheScenario;
+var
+  Writer: IPsBDDFeatureDocumentWriter;
+begin
+  // Arrange
+  Writer := CreateWriter;
+  Writer.Audiences := [auBusiness];
+
+  // Act
+  Writer.BeginScenario('Customer is found',
+    'After I search, I want to see the customer.', [auDeveloper, auTester]);
+
+  // Assert: the description follows the title, in each document of the scenario
+  ExpectLog([
+    'Developer Scenario Customer is found',
+    'Developer Description After I search, I want to see the customer.',
+    'Tester Scenario Customer is found',
+    'Tester Description After I search, I want to see the customer.']);
 end;
 
 procedure TPsBDDFeatureDocumentWriterTests.ScenarioSteps_GoOnlyToTheDocumentsOfTheScenario;

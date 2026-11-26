@@ -4,6 +4,24 @@ PsBDD uses `major.minor.patch` version numbers. While the version is below 1.0,
 a minor release can include breaking changes, and they are listed here. The
 current version is also in the `PSBDD_VERSION` constant in `PsBDD.Framework`.
 
+## Unreleased
+
+### Breaking changes
+
+* **Custom `IPsBDDDocument` implementations need a new `WriteScenario`.** It is now
+  `WriteScenario(const ATitle: string; const ADescription: string = '')`.
+  Code that calls it with a title only still compiles. **To update:** add the
+  parameter to your document's `WriteScenario` and write the description when
+  it isn't blank.
+
+### Added
+
+* **Scenario descriptions.** `BeginScenario(Title, Description, [Audiences])`
+  writes a paragraph under the scenario heading, in Markdown, HTML and the PDF
+  add-on, to the documents the scenario's audiences reach. The table of contents
+  still lists the title only. A blank description writes nothing, and
+  `BeginScenario(Title, [Audiences])` works as before.
+
 ## 0.1.0 - 2026-11-01
 
 The first numbered version.

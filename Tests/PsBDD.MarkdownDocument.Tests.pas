@@ -89,6 +89,10 @@ type
     [Test]
     procedure StandAlone_WritesScenarioStepsAndStatus;
     [Test]
+    procedure ScenarioDescription_IsWrittenBelowTheHeading;
+    [Test]
+    procedure BlankScenarioDescription_WritesNothing;
+    [Test]
     procedure FailedStatus_IncludesTheEscapedMessage;
     [Test]
     procedure Requirement_WithAndWithoutReference;
@@ -108,6 +112,8 @@ type
     procedure NewDocument_MatchesTheCustomerListExample;
     [Test]
     procedure SecondRun_ContinuesTheNumbersAndTheTableOfContents;
+    [Test]
+    procedure ScenarioDescriptions_StayOutOfTheTableOfContents;
     [Test]
     procedure ExistingDocumentWithoutToc_GetsTocAtTheTop;
     [Test]
@@ -404,6 +410,56 @@ begin
     '**Status:** Passed']);
 end;
 
+procedure TPsBDDMarkdownDocumentTests.ScenarioDescription_IsWrittenBelowTheHeading;
+var
+  Document: IPsBDDDocument;
+begin
+  // Arrange
+  Document := NewDocument(DOCUMENT_NAME, True);
+  Document.Open;
+
+  // Act
+  Document.WriteScenario('Customer is found',
+    'After I search, I want to see the *matching* customer.');
+  Document.WriteStep(skGiven, 'a customer list');
+  Document.WriteScenarioStatus(ssPassed, '');
+  Document.Close;
+
+  // Assert: a paragraph of its own, escaped like any other text
+  ExpectFile(DOCUMENT_NAME, [
+    '## Scenario: Customer is found',
+    '',
+    'After I search, I want to see the \*matching\* customer.',
+    '',
+    '* **Given** a customer list',
+    '',
+    '**Status:** Passed']);
+end;
+
+procedure TPsBDDMarkdownDocumentTests.BlankScenarioDescription_WritesNothing;
+var
+  Document: IPsBDDDocument;
+begin
+  // Arrange
+  Document := NewDocument(DOCUMENT_NAME, True);
+  Document.Open;
+
+  // Act: no description, an empty one and one of spaces
+  Document.WriteScenario('None');
+  Document.WriteScenario('Empty', '');
+  Document.WriteScenario('Spaces', '   ');
+  Document.Close;
+
+  // Assert: only the headings, as before descriptions existed
+  ExpectFile(DOCUMENT_NAME, [
+    '## Scenario: None',
+    '',
+    '## Scenario: Empty',
+    '',
+    '## Scenario: Spaces',
+    '']);
+end;
+
 procedure TPsBDDMarkdownDocumentTests.FailedStatus_IncludesTheEscapedMessage;
 var
   Document: IPsBDDDocument;
@@ -608,6 +664,50 @@ begin
   Assert.IsTrue(HasLine(LLines, '# Feature 2: Customer list'));
   Assert.AreEqual('## Scenario 3: Customer is found in the list',
     LLines[High(LLines) - 1]);
+end;
+
+procedure TPsBDDMarkdownDocumentTests.ScenarioDescriptions_StayOutOfTheTableOfContents;
+var
+  Document: IPsBDDDocument;
+  LLines: TArray<string>;
+begin
+  // Arrange: a first run with a described scenario
+  Document := NewDocument(DOCUMENT_NAME, False);
+  Document.Open;
+  Document.WriteFeature('Customer list', '', fsImplemented);
+  Document.WriteScenario('Customer is found', 'First run.');
+  Document.Close;
+
+  // Act: a second run, a new document object on the same file
+  Document := NewDocument(DOCUMENT_NAME, False);
+  Document.Open;
+  Document.WriteFeature('Customer list', '', fsImplemented);
+  Document.WriteScenario('Customer is found again', 'Second run.');
+  Document.Close;
+
+  // Assert: the contents list the titles only, and the numbers continue
+  LLines := ReadLines(DOCUMENT_NAME);
+  Assert.AreEqual(string.Join(sLineBreak, [
+    '# Table of Contents',
+    '',
+    '[BDD-TOC-START]: #',
+    '',
+    '- [Feature 1: Customer list](#feature-1-customer-list)',
+    '  - [Scenario 1: Customer is found](#scenario-1-customer-is-found)',
+    '- [Feature 2: Customer list](#feature-2-customer-list)',
+    '  - [Scenario 2: Customer is found again](#scenario-2-customer-is-found-again)',
+    '',
+    '[BDD-TOC-END]: #']),
+    string.Join(sLineBreak, Copy(LLines, 0, 10)));
+
+  // The first run's description is kept, the second is added below its heading
+  Assert.IsTrue(HasLine(LLines, 'First run.'));
+  Assert.AreEqual(string.Join(sLineBreak, [
+    '## Scenario 2: Customer is found again',
+    '',
+    'Second run.',
+    '']),
+    string.Join(sLineBreak, Copy(LLines, Length(LLines) - 4, 4)));
 end;
 
 procedure TPsBDDMarkdownDocumentTests.ExistingDocumentWithoutToc_GetsTocAtTheTop;

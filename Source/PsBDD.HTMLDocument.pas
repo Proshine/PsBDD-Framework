@@ -160,7 +160,7 @@ type
     procedure WriteFeature(const ATitle, ADescription: string;
       AStatus: TPsBDDFeatureStatus);
     procedure WriteRequirement(const AReference, AText: string);
-    procedure WriteScenario(const ATitle: string);
+    procedure WriteScenario(const ATitle: string; const ADescription: string = '');
     procedure WriteStep(AKind: TPsBDDStepKind; const ADescription: string);
     procedure WriteScenarioStatus(AStatus: TPsBDDScenarioStatus;
       const AMessage: string);
@@ -646,7 +646,7 @@ begin
       [EscapeHtml(AReference), HtmlText(AText)]));
 end;
 
-procedure TPsBDDHTMLDocument.WriteScenario(const ATitle: string);
+procedure TPsBDDHTMLDocument.WriteScenario(const ATitle, ADescription: string);
 var
   LTocClass: string;
 begin
@@ -658,6 +658,9 @@ begin
     LTocClass := '';
   AddText(HeadingText(SCENARIO_TAG, SCENARIO_KIND, ATitle, FScenarioCount,
     LTocClass));
+  // Same paragraph as the feature description, left out when there is none
+  if Trim(ADescription) <> '' then
+    AddText(Format(DESCRIPTION_TEMPLATE, [HtmlText(ADescription)]));
 end;
 
 procedure TPsBDDHTMLDocument.WriteStep(AKind: TPsBDDStepKind;
