@@ -14,7 +14,7 @@ unit Feature.Documents;
 interface
 
 uses
-  PsBDD.Framework;
+  PsBDD.Int, PsBDD.Framework;
 
 /// <summary>The path of a file in Tests\BDDOutput.</summary>
 function OutputPath(const aFileName: string): string;

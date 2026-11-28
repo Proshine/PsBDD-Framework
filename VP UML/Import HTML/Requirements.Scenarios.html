@@ -1,0 +1,50 @@
+<html>
+  <head>
+    <title>Scenarios: textual requirements</title>
+  </head>
+  <body>
+    <h1>Scenarios</h1>
+    <p>A scenario is a chain of Given, When, Then, And and But steps in a DUnitX test. Each step runs a private procedure of the fixture and is written to the documents. A scenario writes its own result when it ends, and a failing step must never look like a passing one. This is the textual analysis of the feature, which is coded and passing (framework tests, 2026-11-26).</p>
+
+    <h2>Requirements</h2>
+    <ul>
+      <li>SCN001 A scenario shall run its steps in the order of the chain Given, When, Then, And and But, running each step's procedure and writing the step's text to the documents before it runs.</li>
+      <li>SCN002 A step that raises an exception shall stop the chain and shall be raised again so that DUnitX reports the failure, and the scenario shall be written as failed with the message of that step.</li>
+      <li>SCN003 A scenario shall write its status, passed or failed, to the documents when it ends, and shall write none when no step ran.</li>
+      <li>SCN004 A teardown registered before the first step shall run when the scenario ends, before the status is written, whether or not a step failed; a scenario shall have one teardown, and registering a second shall raise an invalid-operation error.</li>
+      <li>SCN005 A teardown that fails shall make the scenario failed, with the teardown's message in the status and not raised; when a step failed as well, the status shall show both messages.</li>
+      <li>SCN006 A step shall always have a procedure: a literal nil shall not compile, and a nil procedure variable shall fail the step with an invalid-operation error, so that an unfinished step can never show as passed.</li>
+      <li>SCN007 A scenario created without a document writer shall still run its steps.</li>
+    </ul>
+
+    <h2>Who uses it</h2>
+    <ul>
+      <li>[Actor] Developer</li>
+    </ul>
+
+    <h2>What the developer does</h2>
+    <ul>
+      <li>[Use Case] Run a scenario step by step</li>
+      <li>[Use Case] Stop at the first failing step</li>
+      <li>[Use Case] Clean up after a scenario</li>
+      <li>[Use Case] Start an unfinished step as a failure</li>
+    </ul>
+
+    <h2>What the framework is made of</h2>
+    <ul>
+      <li>[Class] Scenario</li>
+      <li>[Class] Step</li>
+      <li>[Class] Teardown</li>
+      <li>[Class] Scenario document writer</li>
+    </ul>
+
+    <h2>What happens when a scenario runs</h2>
+    <ul>
+      <li>[Action] Write the step's text</li>
+      <li>[Action] Run the step's procedure</li>
+      <li>[Action] Stop the chain on a failure</li>
+      <li>[Action] Run the teardown</li>
+      <li>[Action] Write the status</li>
+    </ul>
+  </body>
+</html>

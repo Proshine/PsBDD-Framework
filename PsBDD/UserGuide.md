@@ -52,11 +52,13 @@ DUnitX reports pass or fail as usual. PsBDD also writes this to a document:
 * DUnitX, which ships with Delphi.
 * Only the RTL. No other libraries are needed.
 
-PsBDD is four units:
+PsBDD is six units:
 
 | Unit | Holds |
 |---|---|
-| `PsBDD.Framework` | The types, the interfaces, `TPsBDDScenario` and `TPsBDDRun` |
+| `PsBDD.Int` | The types and the interfaces: audiences, statuses, `IPsBDDScenario`, `IPsBDDDocument`, `IPsBDDFeatureDocumentWriter` and the rest |
+| `PsBDD.Conversion.Int` | `IPsBDDConversion`, the interface of a conversion made after the run. It needs no other PsBDD unit. |
+| `PsBDD.Framework` | `TPsBDDScenario` and `TPsBDDRun` |
 | `PsBDD.FeatureWriter` | `TPsBDDFeatureDocumentWriter`, which sends each write to the right documents |
 | `PsBDD.MarkdownDocument` | `TPsBDDMarkdownDocument`, the Markdown output |
 | `PsBDD.HTMLDocument` | `TPsBDDHTMLDocument`, the HTML output |
@@ -78,7 +80,7 @@ interface
 
 uses
   DUnitX.TestFramework,
-  PsBDD.Framework;
+  PsBDD.Int, PsBDD.Framework;
 
 type
   [TestFixture]
@@ -964,7 +966,7 @@ uses
   System.SysUtils,
   DUnitX.TestFramework,
   DUnitX.Loggers.Console,
-  PsBDD.Framework,
+  PsBDD.Int, PsBDD.Framework,
   Customer.Feature.Tests in 'Customer.Feature.Tests.pas',
   Order.Feature.Tests in 'Order.Feature.Tests.pas';
 
@@ -1009,7 +1011,7 @@ the conversion:
 ```pascal
 uses
   ...
-  PsBDD.Framework,
+  PsBDD.Int, PsBDD.Framework,
   PsBDD.TMSPDF;
 
 begin
@@ -1074,7 +1076,7 @@ Add `AddOns\TMSPDF\Source` and the TMS FNC Core units to the project's search pa
 
 ### Writing your own conversion
 
-Implement `IPsBDDConversion` from `PsBDD.Framework`: `Convert` does the work
+Implement `IPsBDDConversion` from `PsBDD.Conversion.Int`: `Convert` does the work
 and raises on failure, and `Description` says what it does.
 
 ```pascal
@@ -1220,7 +1222,7 @@ only exists to reject `nil` when compiling. You never use it yourself.
 ### Writing another output format
 
 To write another format while the tests run, implement `IPsBDDDocument` (in
-`PsBDD.Framework`) and add your document with `AddDocument`, the same way as
+`PsBDD.Int`) and add your document with `AddDocument`, the same way as
 the Markdown and HTML documents. `TPsBDDHTMLDocument` and
 `TPsBDDMarkdownDocument` are the examples to follow. Its
 `WriteScenario(Title, Description)` should write the description under the

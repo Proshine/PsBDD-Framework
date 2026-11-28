@@ -41,9 +41,9 @@ __history/
 __recovery/
 *.~*
 
-# Visual Paradigm project backups and lock file
-*.vpp.bak_*
-*.vpp.lck
+# Visual Paradigm's own backups and its lock file (the .vpp itself is kept)
+VP UML/*.vpp.bak_*
+VP UML/.*.vpp.lck
 
 # Working notes for Claude Code: local paths and history, not documentation
 CLAUDE.md

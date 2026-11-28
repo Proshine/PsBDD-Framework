@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project Author="GaryShelton" CommentTableSortAscending="false" CommentTableSortColumn="Date Time" Description="&lt;html&gt;&#13;&#10;  &lt;head&gt;&#13;&#10;    &lt;style type=&quot;text/css&quot;&gt;&#10;      &lt;!--&#10;        body { color: #000000; font-family: Dialog; font-size: 12px }&#10;      --&gt;&#10;    &lt;/style&gt;&#13;&#10;    &#13;&#10;  &lt;/head&gt;&#13;&#10;  &lt;body&gt;&#13;&#10;  &lt;/body&gt;&#13;&#10;&lt;/html&gt;&#13;&#10;" DocumentationType="html" ExportedFromDifferentName="false" ExporterVersion="16.1.1" Name="PsBDD" TextualAnalysisHighlightOptionCaseSensitive="false" UmlVersion="2.x" Xml_structure="simple">
+	<ProjectInfo>
+		<LogicalView/>
+		<ProjectOptions>
+			<DiagramOptions ActivityDiagramControlFlowDisplayOption="\u0000" ActivityDiagramShowActionCallBehaviorOption="\u0000" ActivityDiagramShowActivityEdgeWeight="true" ActivityDiagramShowDiagramFrame="true" ActivityDiagramShowObjectNodeType="true" ActivityDiagramShowPartitionHandle="\u0000" AddDataStoresExtEntitiesToDecomposedDFD="\u0002" AlignColumnProperties="true" AllowConfigShowInOutFlowButtonsInDataFlowDiagram="false" AutoGenerateRoleName="false" AutoSetAttributeType="true" AutoSetColumnType="true" AutoSyncRoleName="true" BlockDefinitionDiagramShowDiagramFrame="true" BpPoolLaneDefaultOrientation="\u0000" BpdAutoStretchPools="true" BpdConnectGatewayWithFlowObjectInDifferentPool="\u0000" BpdDefaultConnectionPointStyle="\u0001" BpdDefaultConnectorStyle="\u0005" BpdDhowIdOption="\u0000" BpdShowActivitiesTypeIcon="true" BusinessProcessDiagramDefaultLanguage="English" ClassVisibilityStyle="\u0001" ConnectorLabelOrientation="\u0000" CreateOneMessagePerDirection="true" DecisionMergeNodeConnectionPointStyle="\u0000" DefaultAssociationEndNavigable="\u0001" DefaultAssociationEndVisibility="\u0000" DefaultAssociationShowFromMultiplicity="true" DefaultAssociationShowFromRoleName="true" DefaultAssociationShowFromRoleVisibility="true" DefaultAssociationShowStereotypes="true" DefaultAssociationShowToMultiplicity="true" DefaultAssociationShowToRoleName="true" DefaultAssociationShowToRoleVisibility="true" DefaultAttributeMultiplicity="false" DefaultAttributeType="" DefaultAttributeVisibility="\u0001" DefaultClassAttributeMultiplicity="" DefaultClassAttributeMultiplicityOrdered="false" DefaultClassAttributeMultiplicityUnique="true" DefaultClassInterfaceBall="false" DefaultClassVisibility="\u0004" DefaultColumnType="integer(10)" DefaultConnectionPointStyle="\u0000" DefaultConnectorStyle="\u0001" DefaultDiagramBackground="rgb(255, 255, 255)" DefaultDisplayAsRobustnessAnalysisIcon="true" DefaultDisplayAsRobustnessAnalysisIconInSequenceDiagram="true" DefaultDisplayAsStereotypeIcon="false" DefaultFontColor="rgb(0, 0, 0)" DefaultGenDiagramTypeFromScenario="\u0000" DefaultHtmlDocFontColor="rgb(0, 0, 0)" DefaultLineJumps="\u0000" DefaultOperationVisibility="\u0004" DefaultParameterDirection="\u0002" DefaultShowAttributeInitialValue="true" DefaultShowAttributeOption="\u0001" DefaultShowClassMemberStereotype="true" DefaultShowDirection="false" DefaultShowMultiplicityConstraints="false" DefaultShowOperationOption="\u0001" DefaultShowOperationSignature="true" DefaultShowOrderedMultiplicityConstraint="true" DefaultShowOwnedAssociationEndAsAttribute="true" DefaultShowOwner="false" DefaultShowOwnerSkipModelInFullyQualifiedOwnerSignature="true" DefaultShowReceptionOption="\u0001" DefaultShowTemplateParameter="true" DefaultShowTypeOption="\u0001" DefaultShowUniqueMultiplicityConstraint="true" DefaultTypeOfSubProcess="\u0000" DefaultWrapClassMember="false" DrawTextAnnotationOpenRectangleFollowConnectorEnd="true" EnableMinimumSize="true" EntityColumnConstraintsPresentation="\u0002" ErdIndexNumOfDigits="-1" ErdIndexPattern="{table_name}" ErdIndexPatternSyncAutomatically="true" ErdManyToManyJoinTableDelimiter="_" EtlTableDiagramFontSize="14" ExpandedSubProcessDiagramContent="\u0001" ForeignKeyArrowHeadSize="\u0002" ForeignKeyConnectorEndPointAssociatedColumn="false" ForeignKeyNamePattern="{reference_table_name}{reference_column_name}" ForeignKeyNamePatternCaseHandling="0" ForeignKeyRelationshipPattern="{association_name}" FractionalMetrics="true" GeneralizationSetNotation="\u0001" GraphicAntiAliasing="true" GridDiagramFontSize="14" InteractionDiagramShowDiagramFrame="true" InternalBlockDiagramShowDiagramFrame="true" LineJumpSize="\u0000" ModelElementNameAlignment="\u0004" MultipleLineClassName="\u0001" PackageDiagramShowDiagramFrame="true" PaintConnectorThroughLabel="false" ParametricDiagramShowDiagramFrame="true" PointConnectorEndToCompartmentMember="true" PrimaryKeyConstraintPattern="" PrimaryKeyNamePattern="ID" RenameConstructorAfterRenameClass="\u0000" RenameExtensionPointToFollowExtendUseCase="\u0000" RequirementDiagramShowDiagramFrame="true" ShapeAutoFitSize="false" ShowActivationsInSequenceDiagram="true" ShowActivityStateNodeCaption="524287" ShowArtifactOption="\u0002" ShowAssociatedDiagramNameOfInteraction="false" ShowAssociationRoleStereotypes="true" ShowAttributeGetterSetter="false" ShowBSElementCode="true" ShowClassEmptyCompartments="false" ShowColumnDefaultValue="false" ShowColumnNullable="true" ShowColumnType="true" ShowColumnUniqueConstraintName="false" ShowColumnUserType="false" ShowComponentOption="\u0002" ShowExtraColumnProperties="true" ShowInOutFlowButtonsInDataFlowDiagram="false" ShowInOutFlowsInSubLevelDiagram="true" ShowMessageOperationSignatureForSequenceAndCommunicationDiagram="true" ShowMessageStereotypeInSequenceAndCommunicationDiagram="true" ShowNumberInCollaborationDiagram="true" ShowNumberInSequenceDiagram="true" ShowPackageNameStyle="\u0000" ShowParameterNameInOperationSignature="true" ShowRowGridLineWithinCompClassDiagram="false" ShowRowGridLineWithinCompERD="true" ShowRowGridLineWithinORMDiagram="true" ShowSchemaNameInERD="true" ShowTransitionTrigger="\u0000" ShowUseCaseExtensionPoint="true" ShowUseCaseID="false" SnapConnectorsAfterZoom="false" StateDiagramShowDiagramFrame="true" StateShowParametersOfInternalActivities="false" StateShowPrePostConditionAndBodyOfInternalActivities="true" StopTargetLifelineOnCreateDestroyMessage="\u0002" SupportHtmlTaggedValue="true" SupportMultipleLineAttribute="true" SuppressImpliedMultiplicityForAttributeAssociationEnd="false" SyncAssociationNameWithAssociationClass="\u0000" SyncAssociationRoleNameWithReferencedAttributeName="true" SyncDocOfInterfaceToSubClass="\u0000" TextAntiAliasing="true" TextualAnalysisGenerateRequirementTextOption="\u0001" TextualAnalysisHighlightOption="\u0000" UnnamedIndexPattern="{table_name}_{column_name}" UseCaseDiagramShowDiagramFrame="true" UseStateNameTab="false" WireflowDiagramDevice="0" WireflowDiagramShowActiveFlowLabel="true" WireflowDiagramTheme="0" WireflowDiagramWireflowShowPreview="true" WireflowDiagramWireflowShowScreenId="true">
+				<DefaultHtmlDocFont Family="Dialog" Size="12" Style="0"/>
+			</DiagramOptions>
+			<GeneralOptions ConfirmSubLevelIdWithDot="true" QuickAddGlossaryTermParentModelId="default"/>
+			<InstantReverseOptions CalculateGeneralizationAndRealization="false" CreateShapeForParentModelOfDraggedClassPackage="false" ReverseGetterSetter="\u0000" ReverseOperationImplementation="false" ShowPackageForNewDiagram="\u0001" ShowPackageOwner="\u0000"/>
+			<ModelQualityOptions EnableModelQualityChecking="false"/>
+			<ORMOptions AlterColumnUserType="true" DecimalPrecision="19" DecimalScale="0" ExportCommentToDatabase="true" FormattedSQL="false" GenerateAssociationWithAttribute="false" GenerateDiagramFromORMWizards="true" GetterSetterVisibility="\u0000" IdGeneratorType="native" MappingFileColumnOrder="\u0000" NumericToClassType="\u0000" QuoteSQLIdentifier="\u0000" RecreateShapeWhenSync="false" SyncToClassDiagramAttributeName="\u0001" SyncToClassDiagramAttributeNamePrefix="" SyncToClassDiagramAttributeNameSuffix="" SyncToClassDiagramClassName="\u0000" SyncToClassDiagramClassNamePrefix="" SyncToClassDiagramClassNameSuffix="" SyncToERDColumnName="\u0000" SyncToERDColumnNamePrefix="" SyncToERDColumnNameSuffix="" SyncToERDTableName="\u0004" SyncToERDTableNamePrefix="" SyncToERDTableNameSuffix="" SynchronizeDefaultValueToColumn="false" SynchronizeName="\u0002" TablePerSubclassFKMapping="\u0000" UpperCaseSQL="true" UseDefaultDecimal="true" WrappingServletRequest="\u0001"/>
+			<RequirementDiagramOptions DefaultWrapMember="true" ShowAttributes="\u0001" SupportHTMLAttribute="false"/>
+			<StateCodeEngineOptions AutoCreateInitialStateInStateDiagram="true" AutoCreateTransitionMethods="true" DefaultInitialStateLocationX="-1" DefaultInitialStateLocationY="-1" GenerateDebugMessage="false" GenerateSample="true" GenerateTryCatch="true" Language="\u0000" RegenerateTransitionMethods="false" SyncTransitionMethods="true"/>
+			<WarningOptions CreateORMClassInDefaultPackage="true"/>
+			<PORepository>
+				<POUserIDFormats>
+					<POUserIDFormat Digits="2" Guid="false" Id="gQyBGEWDIbVCOgmy" LastNumericValue="0" ModelType="BPMNElement" Prefix="BP" Suffix=""/>
+					<POUserIDFormat Digits="2" Guid="false" Id="QQyBGEWDIbVCOgmz" LastNumericValue="0" ModelType="Actor" Prefix="AC" Suffix=""/>
+					<POUserIDFormat Digits="2" Guid="false" Id="QQyBGEWDIbVCOgm0" LastNumericValue="0" ModelType="UseCase" Prefix="UC" Suffix=""/>
+					<POUserIDFormat Digits="3" Guid="false" Id="QQyBGEWDIbVCOgm1" LastNumericValue="0" ModelType="Requirement" Prefix="REQ" Suffix=""/>
+					<POUserIDFormat Digits="3" Guid="false" Id="QQyBGEWDIbVCOgm2" LastNumericValue="0" ModelType="BusinessRule" Prefix="BR" Suffix=""/>
+					<POUserIDFormat Digits="-1" Guid="false" Id="QQyBGEWDIbVCOgm3" LastNumericValue="0" ModelType="BusinessProcessDiagram" Prefix="" Suffix=""/>
+				</POUserIDFormats>
+			</PORepository>
+		</ProjectOptions>
+	</ProjectInfo>
+	<Models>
+		<Package Abstract="false" BacklogActivityId="0" Documentation_plain="" ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgK0000000069" Leaf="false" Name="System overview (packages)" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+			<ModelChildren>
+				<Package Abstract="false" BacklogActivityId="0" Documentation_plain="" ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000053" Leaf="false" Name="PsBDD.Int.pas" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+					<ModelChildren>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    In PsBDD.Int: audiences, statuses, step kind, the document target and the run start.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="In PsBDD.Int: audiences, statuses, step kind, the document target and the run start." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000001" Leaf="false" Name="Types" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<ToSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000023" Name=""/>
+								<Dependency Idref="PsPkgL0000000025" Name=""/>
+								<Dependency Idref="PsPkgL0000000029" Name=""/>
+							</ToSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000002" Name="Types"/>
+							</MasterView>
+						</Package>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    In PsBDD.Int: IPsBDDDocument, IPsBDDScenario, IPsBDDScenarioDocumentWriter, IPsBDDFeatureDocumentWriter and TPsBDDStepCannotBeNil (a type).&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="In PsBDD.Int: IPsBDDDocument, IPsBDDScenario, IPsBDDScenarioDocumentWriter, IPsBDDFeatureDocumentWriter and TPsBDDStepCannotBeNil (a type)." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000003" Leaf="false" Name="Interfaces" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<FromSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000023" Name=""/>
+							</FromSimpleRelationships>
+							<ToSimpleRelationships>
+								<Realization Idref="PsPkgL0000000027" Name=""/>
+								<Realization Idref="PsPkgL0000000033" Name=""/>
+								<Realization Idref="PsPkgL0000000035" Name=""/>
+								<Dependency Idref="PsPkgL0000000047" Name=""/>
+							</ToSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000004" Name="Interfaces"/>
+							</MasterView>
+						</Package>
+					</ModelChildren>
+					<MasterView>
+						<Package Idref="PsPkgS0000000054" Name="PsBDD.Int.pas"/>
+					</MasterView>
+				</Package>
+				<Package Abstract="false" BacklogActivityId="0" Documentation_plain="" ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000055" Leaf="false" Name="PsBDD.Conversion.Int.pas" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+					<ModelChildren>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    The only declaration of PsBDD.Conversion.Int. It needs no other PsBDD unit.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="The only declaration of PsBDD.Conversion.Int. It needs no other PsBDD unit." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000005" Leaf="false" Name="IPsBDDConversion" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<ToSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000031" Name=""/>
+								<Realization Idref="PsPkgL0000000039" Name=""/>
+							</ToSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000006" Name="IPsBDDConversion"/>
+							</MasterView>
+						</Package>
+					</ModelChildren>
+					<MasterView>
+						<Package Idref="PsPkgS0000000056" Name="PsBDD.Conversion.Int.pas"/>
+					</MasterView>
+				</Package>
+				<Package Abstract="false" BacklogActivityId="0" Documentation_plain="" ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000057" Leaf="false" Name="PsBDD.Framework.pas" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+					<ModelChildren>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    In PsBDD.Framework: runs the steps and writes the status.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="In PsBDD.Framework: runs the steps and writes the status." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000007" Leaf="false" Name="TPsBDDScenario" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<FromSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000025" Name=""/>
+								<Realization Idref="PsPkgL0000000027" Name=""/>
+							</FromSimpleRelationships>
+							<ToSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000043" Name=""/>
+							</ToSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000008" Name="TPsBDDScenario"/>
+							</MasterView>
+						</Package>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    In PsBDD.Framework: run history, preambles and the conversions after the run.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="In PsBDD.Framework: run history, preambles and the conversions after the run." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000009" Leaf="false" Name="TPsBDDRun" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<FromSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000029" Name=""/>
+								<Dependency Idref="PsPkgL0000000031" Name=""/>
+							</FromSimpleRelationships>
+							<ToSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000037" Name=""/>
+								<Dependency Idref="PsPkgL0000000049" Name=""/>
+							</ToSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000010" Name="TPsBDDRun"/>
+							</MasterView>
+						</Package>
+					</ModelChildren>
+					<MasterView>
+						<Package Idref="PsPkgS0000000058" Name="PsBDD.Framework.pas"/>
+					</MasterView>
+				</Package>
+				<Package Abstract="false" BacklogActivityId="0" Documentation_plain="" ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000059" Leaf="false" Name="Other PsBDD units" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+					<ModelChildren>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    PsBDD.FeatureWriter: implements both writer interfaces.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="PsBDD.FeatureWriter: implements both writer interfaces." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000011" Leaf="false" Name="PsBDD.FeatureWriter.pas" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<FromSimpleRelationships>
+								<Realization Idref="PsPkgL0000000033" Name=""/>
+							</FromSimpleRelationships>
+							<ToSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000041" Name=""/>
+							</ToSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000012" Name="PsBDD.FeatureWriter.pas"/>
+							</MasterView>
+						</Package>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    PsBDD.MarkdownDocument and PsBDD.HTMLDocument: both implement IPsBDDDocument and use TPsBDDRun.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="PsBDD.MarkdownDocument and PsBDD.HTMLDocument: both implement IPsBDDDocument and use TPsBDDRun." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000013" Leaf="false" Name="PsBDD.MarkdownDocument.pas&#10;PsBDD.HTMLDocument.pas" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<FromSimpleRelationships>
+								<Realization Idref="PsPkgL0000000035" Name=""/>
+								<Dependency Idref="PsPkgL0000000037" Name=""/>
+							</FromSimpleRelationships>
+							<ToSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000045" Name=""/>
+							</ToSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000014" Name="PsBDD.MarkdownDocument.pas&#10;PsBDD.HTMLDocument.pas"/>
+							</MasterView>
+						</Package>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    PsBDD.TMSPDF: implements IPsBDDConversion and needs TMS FNC Core.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="PsBDD.TMSPDF: implements IPsBDDConversion and needs TMS FNC Core." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000015" Leaf="false" Name="PsBDD.TMSPDF.pas" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<FromSimpleRelationships>
+								<Realization Idref="PsPkgL0000000039" Name=""/>
+							</FromSimpleRelationships>
+							<ToSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000051" Name=""/>
+							</ToSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000016" Name="PsBDD.TMSPDF.pas"/>
+							</MasterView>
+						</Package>
+					</ModelChildren>
+					<MasterView>
+						<Package Idref="PsPkgS0000000060" Name="Other PsBDD units"/>
+					</MasterView>
+				</Package>
+				<Package Abstract="false" BacklogActivityId="0" Documentation_plain="" ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000061" Leaf="false" Name="Your project" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+					<ModelChildren>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    SetupFixture, the test methods and the private step procedures.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="SetupFixture, the test methods and the private step procedures." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000017" Leaf="false" Name="Your fixture class" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<FromSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000041" Name=""/>
+								<Dependency Idref="PsPkgL0000000043" Name=""/>
+							</FromSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000018" Name="Your fixture class"/>
+							</MasterView>
+						</Package>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    The provided formats (Markdown, HTML, the PDF add-on) or your own custom format.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="The provided formats (Markdown, HTML, the PDF add-on) or your own custom format." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000019" Leaf="false" Name="Output format" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<FromSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000045" Name=""/>
+								<Dependency Idref="PsPkgL0000000047" Name=""/>
+							</FromSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000020" Name="Output format"/>
+							</MasterView>
+						</Package>
+						<Package Abstract="false" BacklogActivityId="0" Documentation="&lt;html&gt;&#10;  &lt;head&gt;&#10;&#10;  &lt;/head&gt;&#10;  &lt;body&gt;&#10;    RunStart, preambles and conversions.&#10;  &lt;/body&gt;&#10;&lt;/html&gt;&#10;" Documentation_plain="RunStart, preambles and conversions." ConnectToCodeModel="1" DefaultDiagramId_IsNull="true" Id="PsPkgM0000000021" Leaf="false" Name="Project file (.dpr)" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" Root="false" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="public">
+							<FromSimpleRelationships>
+								<Dependency Idref="PsPkgL0000000049" Name=""/>
+								<Dependency Idref="PsPkgL0000000051" Name=""/>
+							</FromSimpleRelationships>
+							<MasterView>
+								<Package Idref="PsPkgS0000000022" Name="Project file (.dpr)"/>
+							</MasterView>
+						</Package>
+					</ModelChildren>
+					<MasterView>
+						<Package Idref="PsPkgS0000000062" Name="Your project"/>
+					</MasterView>
+				</Package>
+			</ModelChildren>
+			<SubDiagrams>
+				<PackageDiagram Idref="PsPkgD0000000068"/>
+			</SubDiagrams>
+		</Package>
+		<ModelRelationshipContainer BacklogActivityId="0" Documentation_plain="" Id="PsBddR0000000005" Name="relationships" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" UserIDLastNumericValue="0" UserID_IsNull="true">
+			<ModelChildren>
+				<ModelRelationshipContainer BacklogActivityId="0" Documentation_plain="" Id="PsClsR0000650001" Name="Dependency" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" UserIDLastNumericValue="0" UserID_IsNull="true">
+					<ModelChildren>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000003" Id="PsPkgL0000000023" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000001" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000024"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000007" Id="PsPkgL0000000025" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000001" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000026"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000009" Id="PsPkgL0000000029" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000001" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000030"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000009" Id="PsPkgL0000000031" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000005" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000032"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000013" Id="PsPkgL0000000037" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000009" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000038"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000017" Id="PsPkgL0000000041" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000011" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000042"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000017" Id="PsPkgL0000000043" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000007" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000044"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000019" Id="PsPkgL0000000045" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000013" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000046"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000019" Id="PsPkgL0000000047" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000003" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000048"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000021" Id="PsPkgL0000000049" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000009" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000050"/>
+							</MasterView>
+						</Dependency>
+						<Dependency BacklogActivityId="0" Documentation_plain="" From="PsPkgM0000000021" Id="PsPkgL0000000051" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000015" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Dependency Idref="PsPkgC0000000052"/>
+							</MasterView>
+						</Dependency>
+					</ModelChildren>
+				</ModelRelationshipContainer>
+				<ModelRelationshipContainer BacklogActivityId="0" Documentation_plain="" Id="PsClsR0000000279" Name="Realization" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" UserIDLastNumericValue="0" UserID_IsNull="true">
+					<ModelChildren>
+						<Realization BacklogActivityId="0" ConnectToCodeModel="1" Mapping_IsNull="true" Documentation_plain="" From="PsPkgM0000000007" Id="PsPkgL0000000027" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000003" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Realization Idref="PsPkgC0000000028"/>
+							</MasterView>
+						</Realization>
+						<Realization BacklogActivityId="0" ConnectToCodeModel="1" Mapping_IsNull="true" Documentation_plain="" From="PsPkgM0000000011" Id="PsPkgL0000000033" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000003" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Realization Idref="PsPkgC0000000034"/>
+							</MasterView>
+						</Realization>
+						<Realization BacklogActivityId="0" ConnectToCodeModel="1" Mapping_IsNull="true" Documentation_plain="" From="PsPkgM0000000013" Id="PsPkgL0000000035" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000003" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Realization Idref="PsPkgC0000000036"/>
+							</MasterView>
+						</Realization>
+						<Realization BacklogActivityId="0" ConnectToCodeModel="1" Mapping_IsNull="true" Documentation_plain="" From="PsPkgM0000000015" Id="PsPkgL0000000039" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" QualityReason_IsNull="true" QualityScore="-1" To="PsPkgM0000000005" UserIDLastNumericValue="0" UserID_IsNull="true" Visibility="Unspecified">
+							<MasterView>
+								<Realization Idref="PsPkgC0000000040"/>
+							</MasterView>
+						</Realization>
+					</ModelChildren>
+				</ModelRelationshipContainer>
+			</ModelChildren>
+		</ModelRelationshipContainer>
+	</Models>
+	<Diagrams>
+		<PackageDiagram AlignToGrid="false" AutoFitShapesSize="false" ConnectionPointStyle="0" ConnectorLabelOrientation="0" ConnectorLineJumps="0" ConnectorLineJumpsSize="0" ConnectorModelElementNameAlignment="4" ConnectorStyle="1" DiagramBackground="rgb(255, 255, 255)" Editable="true" FilterByViewpointLegend="true" FollowDiagramParentElement="true" GridColor="rgb(192, 192, 192)" GridHeight="10" GridVisible="false" GridWidth="10" Height="940" HideConnectorIfFromToIsHidden="0" HideEmptyTaggedValues="false" Id="PsPkgD0000000068" ImageHeight="0" ImageScale="1.0" ImageWidth="0" InitializeDiagramForCreate="true" Maximized="false" ModelElementNameAlignment="4" Name="Units and dependencies (package diagram, an arrow means uses or implements)" PaintConnectorThroughLabel="1" ParentModel="PsPkgK0000000069" PmAuthor="GaryShelton" PmCreateDateTime="2026-11-26T11:27:08.549" PmLastModified="2026-11-26T11:27:08.549" PointConnectorEndToCompartmentMember="true" QualityScore="-1" RequestFitSizeWithPromptUser="false" RequestValidateSnapToGrid="false" ShapePresentationOption="0" ShowActivityStateNodeCaption="524287" ShowAllocatedFrom="true" ShowAllocatedTo="true" ShowColorLegend="false" ShowConnectorLegend="false" ShowConnectorName="0" ShowConstraints="false" ShowDefaultPackage="true" ShowDiagramFrame="true" ShowInformationItemOption="2" ShowPMAuthor="false" ShowPMDifficulty="false" ShowPMDiscipline="false" ShowPMIteration="false" ShowPMPhase="false" ShowPMPriority="false" ShowPMStatus="false" ShowPMVersion="false" ShowPackageNameStyle="0" ShowRelationshipConstraintExpression="false" ShowShapeLegend="false" ShowShapeStereotypeIconName="true" ShowStereotypes="true" ShowTaggedValues="false" TeamworkCreateDateTime="0" TrimmedHeight="0" TrimmedWidth="0" Width="1020" X="0" Y="0" ZoomRatio="1.0" _globalPaletteOption="true">
+			<ShapeGroups>
+				<ShapeGroup Id="PsPkgG0000000063"/>
+				<ShapeGroup Id="PsPkgG0000000064"/>
+				<ShapeGroup Id="PsPkgG0000000065"/>
+				<ShapeGroup Id="PsPkgG0000000066"/>
+				<ShapeGroup Id="PsPkgG0000000067"/>
+			</ShapeGroups>
+			<Shapes>
+				<Package Background="rgb(233, 241, 224)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(180, 178, 169)" Height="200" Id="PsPkgS0000000054" MetaModelElement="PsPkgM0000000053" Model="PsPkgM0000000053" ModelElementNameAlignment="1" Name="PsBDD.Int.pas" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="660" X="20" Y="20" ZOrder="102">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(180, 178, 169)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="98" X="0" Y="0"/>
+					<DiagramElementChildren>
+						<Package Background="rgb(241, 239, 232)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(95, 94, 90)" Height="120" Id="PsPkgS0000000002" MetaModelElement="PsPkgM0000000001" Model="PsPkgM0000000001" ModelElementNameAlignment="1" Name="Types" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="150" X="60" Y="65" ZOrder="2">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(95, 94, 90)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="60" X="0" Y="0"/>
+							<FillColor Color="rgb(241, 239, 232)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000063"/>
+						</Package>
+						<Package Background="rgb(238, 237, 254)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(83, 74, 183)" Height="120" Id="PsPkgS0000000004" MetaModelElement="PsPkgM0000000003" Model="PsPkgM0000000003" ModelElementNameAlignment="1" Name="Interfaces" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="370" X="270" Y="65" ZOrder="4">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(83, 74, 183)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="79" X="0" Y="0"/>
+							<FillColor Color="rgb(238, 237, 254)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000063"/>
+						</Package>
+					</DiagramElementChildren>
+					<FillColor Color="rgb(233, 241, 224)" Style="1" Transparency="0" Type="1"/>
+					<ShapeGroup Id="PsPkgG0000000063"/>
+				</Package>
+				<Package Background="rgb(233, 241, 224)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(180, 178, 169)" Height="200" Id="PsPkgS0000000056" MetaModelElement="PsPkgM0000000055" Model="PsPkgM0000000055" ModelElementNameAlignment="1" Name="PsBDD.Conversion.Int.pas" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="220" X="720" Y="20" ZOrder="104">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(180, 178, 169)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="170" X="0" Y="0"/>
+					<DiagramElementChildren>
+						<Package Background="rgb(238, 237, 254)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(83, 74, 183)" Height="100" Id="PsPkgS0000000006" MetaModelElement="PsPkgM0000000005" Model="PsPkgM0000000005" ModelElementNameAlignment="1" Name="IPsBDDConversion" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="160" X="750" Y="65" ZOrder="6">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(83, 74, 183)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="118" X="0" Y="0"/>
+							<FillColor Color="rgb(238, 237, 254)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000064"/>
+						</Package>
+					</DiagramElementChildren>
+					<FillColor Color="rgb(233, 241, 224)" Style="1" Transparency="0" Type="1"/>
+					<ShapeGroup Id="PsPkgG0000000064"/>
+				</Package>
+				<Package Background="rgb(227, 239, 250)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(180, 178, 169)" Height="150" Id="PsPkgS0000000058" MetaModelElement="PsPkgM0000000057" Model="PsPkgM0000000057" ModelElementNameAlignment="1" Name="PsBDD.Framework.pas" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="920" X="20" Y="300" ZOrder="106">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(180, 178, 169)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="138" X="0" Y="0"/>
+					<DiagramElementChildren>
+						<Package Background="rgb(225, 245, 238)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(15, 110, 86)" Height="80" Id="PsPkgS0000000008" MetaModelElement="PsPkgM0000000007" Model="PsPkgM0000000007" ModelElementNameAlignment="1" Name="TPsBDDScenario" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="230" X="60" Y="345" ZOrder="8">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(15, 110, 86)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="105" X="0" Y="0"/>
+							<FillColor Color="rgb(225, 245, 238)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000065"/>
+						</Package>
+						<Package Background="rgb(225, 245, 238)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(15, 110, 86)" Height="80" Id="PsPkgS0000000010" MetaModelElement="PsPkgM0000000009" Model="PsPkgM0000000009" ModelElementNameAlignment="1" Name="TPsBDDRun" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="230" X="690" Y="345" ZOrder="10">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(15, 110, 86)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="72" X="0" Y="0"/>
+							<FillColor Color="rgb(225, 245, 238)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000065"/>
+						</Package>
+					</DiagramElementChildren>
+					<FillColor Color="rgb(227, 239, 250)" Style="1" Transparency="0" Type="1"/>
+					<ShapeGroup Id="PsPkgG0000000065"/>
+				</Package>
+				<Package Background="rgb(245, 236, 223)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(180, 178, 169)" Height="160" Id="PsPkgS0000000060" MetaModelElement="PsPkgM0000000059" Model="PsPkgM0000000059" ModelElementNameAlignment="1" Name="Other PsBDD units" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="920" X="20" Y="520" ZOrder="108">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(180, 178, 169)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="124" X="0" Y="0"/>
+					<DiagramElementChildren>
+						<Package Background="rgb(225, 245, 238)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(15, 110, 86)" Height="80" Id="PsPkgS0000000012" MetaModelElement="PsPkgM0000000011" Model="PsPkgM0000000011" ModelElementNameAlignment="1" Name="PsBDD.FeatureWriter.pas" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="260" X="60" Y="565" ZOrder="12">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(15, 110, 86)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="164" X="0" Y="0"/>
+							<FillColor Color="rgb(225, 245, 238)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000066"/>
+						</Package>
+						<Package Background="rgb(225, 245, 238)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(15, 110, 86)" Height="80" Id="PsPkgS0000000014" MetaModelElement="PsPkgM0000000013" Model="PsPkgM0000000013" ModelElementNameAlignment="1" Name="PsBDD.MarkdownDocument.pas&#10;PsBDD.HTMLDocument.pas" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="260" X="370" Y="565" ZOrder="14">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(15, 110, 86)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="30" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="183" X="0" Y="0"/>
+							<FillColor Color="rgb(225, 245, 238)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000066"/>
+						</Package>
+						<Package Background="rgb(225, 245, 238)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(15, 110, 86)" Height="80" Id="PsPkgS0000000016" MetaModelElement="PsPkgM0000000015" Model="PsPkgM0000000015" ModelElementNameAlignment="1" Name="PsBDD.TMSPDF.pas" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="240" X="680" Y="565" ZOrder="16">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(15, 110, 86)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="118" X="0" Y="0"/>
+							<FillColor Color="rgb(225, 245, 238)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000066"/>
+						</Package>
+					</DiagramElementChildren>
+					<FillColor Color="rgb(245, 236, 223)" Style="1" Transparency="0" Type="1"/>
+					<ShapeGroup Id="PsPkgG0000000066"/>
+				</Package>
+				<Package Background="rgb(238, 238, 237)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(180, 178, 169)" Height="140" Id="PsPkgS0000000062" MetaModelElement="PsPkgM0000000061" Model="PsPkgM0000000061" ModelElementNameAlignment="1" Name="Your project" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="920" X="20" Y="760" ZOrder="110">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(180, 178, 169)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="92" X="0" Y="0"/>
+					<DiagramElementChildren>
+						<Package Background="rgb(250, 236, 231)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(153, 60, 29)" Height="70" Id="PsPkgS0000000018" MetaModelElement="PsPkgM0000000017" Model="PsPkgM0000000017" ModelElementNameAlignment="1" Name="Your fixture class" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="260" X="60" Y="805" ZOrder="18">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(153, 60, 29)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="131" X="0" Y="0"/>
+							<FillColor Color="rgb(250, 236, 231)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000067"/>
+						</Package>
+						<Package Background="rgb(250, 236, 231)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(153, 60, 29)" Height="70" Id="PsPkgS0000000020" MetaModelElement="PsPkgM0000000019" Model="PsPkgM0000000019" ModelElementNameAlignment="1" Name="Output format" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="260" X="370" Y="805" ZOrder="20">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(153, 60, 29)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="98" X="0" Y="0"/>
+							<FillColor Color="rgb(250, 236, 231)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000067"/>
+						</Package>
+						<Package Background="rgb(250, 236, 231)" ConnectToPoint="true" ConnectionPointType="2" CoverConnector="false" CreatorDiagramType="PackageDiagram" Foreground="rgb(153, 60, 29)" Height="70" Id="PsPkgS0000000022" MetaModelElement="PsPkgM0000000021" Model="PsPkgM0000000021" ModelElementNameAlignment="1" Name="Project file (.dpr)" OverrideAppearanceWithStereotypeIcon="true" ParentConnectorDTheta="0.0" ParentConnectorHeaderLength="40" ParentConnectorLineLength="10" PresentationOption="4" PrimitiveShapeType="0" RequestDefaultSize="false" RequestFitSize="false" RequestFitSizeFromCenter="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" RequestSetSizeOption="0" Selectable="true" ShowAllocatedFrom="0" ShowAllocatedTo="0" ShowOwnerOption="3" ShowPackageNameStyle="1" ShowStereotypeIconName="0" ShowTaggedValues="0" Width="240" X="680" Y="805" ZOrder="22">
+							<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+							<Line Cap="0" Color="rgb(153, 60, 29)" Transparency="0" Weight="1.0">
+								<Stroke/>
+							</Line>
+							<Caption Height="20" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="FreeMove" Visible="true" Width="138" X="0" Y="0"/>
+							<FillColor Color="rgb(250, 236, 231)" Style="1" Transparency="0" Type="1"/>
+							<ShapeGroup Id="PsPkgG0000000067"/>
+						</Package>
+					</DiagramElementChildren>
+					<FillColor Color="rgb(238, 238, 237)" Style="1" Transparency="0" Type="1"/>
+					<ShapeGroup Id="PsPkgG0000000067"/>
+				</Package>
+			</Shapes>
+			<Connectors>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000004" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="100" Id="PsPkgC0000000024" MetaModelElement="PsPkgL0000000023" Model="PsPkgL0000000023" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000002" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="160" X="160" Y="75" ZOrder="122">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="276" Y="119"/>
+					<Points>
+						<Point X="270.0" Y="125.0"/>
+						<Point X="210.0" Y="125.0"/>
+					</Points>
+				</Dependency>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000008" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="260" Id="PsPkgC0000000026" MetaModelElement="PsPkgL0000000025" Model="PsPkgL0000000025" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000002" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="100" X="50" Y="135" ZOrder="124">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="106" Y="259"/>
+					<Points>
+						<Point X="100.0" Y="345.0"/>
+						<Point X="100.0" Y="185.0"/>
+					</Points>
+				</Dependency>
+				<Realization Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000008" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="260" Id="PsPkgC0000000028" MetaModelElement="PsPkgL0000000027" Model="PsPkgL0000000027" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000004" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="150" X="200" Y="135" ZOrder="126">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="256" Y="302"/>
+					<Points>
+						<Point X="250.0" Y="345.0"/>
+						<Point X="250.0" Y="270.0"/>
+						<Point X="300.0" Y="270.0"/>
+						<Point X="300.0" Y="185.0"/>
+					</Points>
+				</Realization>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000010" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="260" Id="PsPkgC0000000030" MetaModelElement="PsPkgL0000000029" Model="PsPkgL0000000029" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000002" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="660" X="110" Y="135" ZOrder="128">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="726" Y="284"/>
+					<Points>
+						<Point X="720.0" Y="345.0"/>
+						<Point X="720.0" Y="235.0"/>
+						<Point X="160.0" Y="235.0"/>
+						<Point X="160.0" Y="185.0"/>
+					</Points>
+				</Dependency>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000010" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="280" Id="PsPkgC0000000032" MetaModelElement="PsPkgL0000000031" Model="PsPkgL0000000031" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000006" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="100" X="780" Y="115" ZOrder="130">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="836" Y="249"/>
+					<Points>
+						<Point X="830.0" Y="345.0"/>
+						<Point X="830.0" Y="165.0"/>
+					</Points>
+				</Dependency>
+				<Realization Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000012" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="505" Id="PsPkgC0000000034" MetaModelElement="PsPkgL0000000033" Model="PsPkgL0000000033" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000004" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="125" X="270" Y="135" ZOrder="132">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="326" Y="584"/>
+					<Points>
+						<Point X="320.0" Y="590.0"/>
+						<Point X="345.0" Y="590.0"/>
+						<Point X="345.0" Y="185.0"/>
+					</Points>
+				</Realization>
+				<Realization Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000014" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="480" Id="PsPkgC0000000036" MetaModelElement="PsPkgL0000000035" Model="PsPkgL0000000035" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000004" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="100" X="470" Y="135" ZOrder="134">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="526" Y="369"/>
+					<Points>
+						<Point X="520.0" Y="565.0"/>
+						<Point X="520.0" Y="185.0"/>
+					</Points>
+				</Realization>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000014" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="240" Id="PsPkgC0000000038" MetaModelElement="PsPkgL0000000037" Model="PsPkgL0000000037" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000010" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="290" X="540" Y="375" ZOrder="136">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="596" Y="522"/>
+					<Points>
+						<Point X="590.0" Y="565.0"/>
+						<Point X="590.0" Y="490.0"/>
+						<Point X="780.0" Y="490.0"/>
+						<Point X="780.0" Y="425.0"/>
+					</Points>
+				</Dependency>
+				<Realization Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000016" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="575" Id="PsPkgC0000000040" MetaModelElement="PsPkgL0000000039" Model="PsPkgL0000000039" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000006" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="150" X="860" Y="65" ZOrder="138">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="926" Y="584"/>
+					<Points>
+						<Point X="920.0" Y="590.0"/>
+						<Point X="960.0" Y="590.0"/>
+						<Point X="960.0" Y="115.0"/>
+						<Point X="910.0" Y="115.0"/>
+					</Points>
+				</Realization>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000018" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="260" Id="PsPkgC0000000042" MetaModelElement="PsPkgL0000000041" Model="PsPkgL0000000041" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000012" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="100" X="140" Y="595" ZOrder="140">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="196" Y="719"/>
+					<Points>
+						<Point X="190.0" Y="805.0"/>
+						<Point X="190.0" Y="645.0"/>
+					</Points>
+				</Dependency>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000018" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="555" Id="PsPkgC0000000044" MetaModelElement="PsPkgL0000000043" Model="PsPkgL0000000043" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000008" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="120" X="-10" Y="335" ZOrder="142">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="66" Y="834"/>
+					<Points>
+						<Point X="60.0" Y="840.0"/>
+						<Point X="40.0" Y="840.0"/>
+						<Point X="40.0" Y="385.0"/>
+						<Point X="60.0" Y="385.0"/>
+					</Points>
+				</Dependency>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000020" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="260" Id="PsPkgC0000000046" MetaModelElement="PsPkgL0000000045" Model="PsPkgL0000000045" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000014" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="100" X="450" Y="595" ZOrder="144">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="506" Y="719"/>
+					<Points>
+						<Point X="500.0" Y="805.0"/>
+						<Point X="500.0" Y="645.0"/>
+					</Points>
+				</Dependency>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000020" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="755" Id="PsPkgC0000000048" MetaModelElement="PsPkgL0000000047" Model="PsPkgL0000000047" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000004" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="160" X="550" Y="135" ZOrder="146">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="636" Y="834"/>
+					<Points>
+						<Point X="630.0" Y="840.0"/>
+						<Point X="660.0" Y="840.0"/>
+						<Point X="660.0" Y="265.0"/>
+						<Point X="600.0" Y="265.0"/>
+						<Point X="600.0" Y="185.0"/>
+					</Points>
+				</Dependency>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000022" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="555" Id="PsPkgC0000000050" MetaModelElement="PsPkgL0000000049" Model="PsPkgL0000000049" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000010" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="160" X="870" Y="335" ZOrder="148">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="926" Y="834"/>
+					<Points>
+						<Point X="920.0" Y="840.0"/>
+						<Point X="980.0" Y="840.0"/>
+						<Point X="980.0" Y="385.0"/>
+						<Point X="920.0" Y="385.0"/>
+					</Points>
+				</Dependency>
+				<Dependency Background="rgb(122, 207, 245)" ConnectorLabelOrientation="4" ConnectorLineJumps="4" ConnectorStyle="Follow Diagram" CreatorDiagramType="PackageDiagram" Foreground="rgb(0, 0, 0)" From="PsPkgS0000000022" FromConnectType="0" FromPinType="1" FromShapeXDiff="0" FromShapeYDiff="0" Height="260" Id="PsPkgC0000000052" MetaModelElement="PsPkgL0000000051" Model="PsPkgL0000000051" ModelElementNameAlignment="4" PaintThroughLabel="2" RequestRebuild="false" RequestRebuildFromEnd="false" RequestRebuildToEnd="false" RequestResetCaption="false" RequestResetCaptionFitWidth="false" RequestResetCaptionSize="false" Selectable="true" ShowConnectorName="2" To="PsPkgS0000000016" ToConnectType="0" ToPinType="1" ToShapeXDiff="0" ToShapeYDiff="0" UseFromShapeCenter="true" UseToShapeCenter="true" Width="100" X="750" Y="595" ZOrder="150">
+					<ElementFont Color="rgb(0, 0, 0)" Name="Dialog" Size="11" Style="0"/>
+					<Line Cap="0" Color="rgb(0, 0, 0)" Transparency="0" Weight="1.0">
+						<Stroke/>
+					</Line>
+					<Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="None" Visible="true" Width="20" X="806" Y="719"/>
+					<Points>
+						<Point X="800.0" Y="805.0"/>
+						<Point X="800.0" Y="645.0"/>
+					</Points>
+				</Dependency>
+			</Connectors>
+		</PackageDiagram>
+	</Diagrams>
+</Project>

@@ -36,6 +36,8 @@ uses
   System.SysUtils,
   DUnitX.TestFramework,
   DUnitX.Loggers.Console,
+  PsBDD.Conversion.Int in '..\Source\PsBDD.Conversion.Int.pas',
+  PsBDD.Int in '..\Source\PsBDD.Int.pas',
   PsBDD.Framework in '..\Source\PsBDD.Framework.pas',
   PsBDD.FeatureWriter in '..\Source\PsBDD.FeatureWriter.pas',
   PsBDD.MarkdownDocument in '..\Source\PsBDD.MarkdownDocument.pas',

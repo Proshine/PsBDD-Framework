@@ -41,7 +41,7 @@ interface
 uses
   System.SysUtils, System.Classes,
   DUnitX.TestFramework,
-  PsBDD.Framework, PsBDD.MarkdownDocument, PsBDD.TMSPDF;
+  PsBDD.Conversion.Int, PsBDD.Int, PsBDD.Framework, PsBDD.MarkdownDocument, PsBDD.TMSPDF;
 
 type
   TPdfContent = record
@@ -84,6 +84,8 @@ type
     procedure Convert_CreatesTheMissingFolder;
     [Test]
     procedure StandAlone_DrawsFeatureScenariosStepsAndStatus;
+    [Test]
+    procedure ScenarioDescription_IsDrawnBetweenTheHeadingAndTheSteps;
     [Test]
     procedure Combined_StartsWithATableOfContentsPage;
     [Test]
@@ -308,6 +310,30 @@ begin
   Assert.Contains(LText, 'And exactly one match is returned');
   Assert.Contains(LText, 'But the customer list still holds 2 customers');
   Assert.Contains(LText, 'Status: Passed');
+end;
+
+procedure TPsBDDTMSPDFConversionTests.ScenarioDescription_IsDrawnBetweenTheHeadingAndTheSteps;
+var
+  Document: IPsBDDDocument;
+  LText: string;
+begin
+  // Arrange
+  Document := NewMarkdown(True);
+  Document.Open;
+  Document.WriteScenario('Customer is found',
+    'After I search, I want to see the *matching* customer.');
+  Document.WriteStep(skGiven, 'a customer list');
+  Document.WriteScenarioStatus(ssPassed, '');
+  Document.Close;
+
+  // Act
+  Convert;
+
+  // Assert: the Markdown escapes are removed, and the order is kept
+  LText := ReadPdf.AllText;
+  Assert.IsTrue(TRegEx.IsMatch(LText,
+    'Scenario: Customer is found\s+After I search, I want to see the \*matching\* customer\.\s+Given a customer list'),
+    'The description is not between the heading and the first step: ' + LText);
 end;
 
 procedure TPsBDDTMSPDFConversionTests.Combined_StartsWithATableOfContentsPage;

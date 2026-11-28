@@ -18,7 +18,7 @@ uses
   Vcl.Forms,
   Spring.Container,
   DUnitX.TestFramework,
-  PsBDD.Framework,
+  PsBDD.Int, PsBDD.Framework,
   Dialogs.Int;
 
 type

@@ -8,6 +8,18 @@ current version is also in the `PSBDD_VERSION` constant in `PsBDD.Framework`.
 
 ### Breaking changes
 
+* **The types and interfaces moved to two new units.** Behaviour doesn't change.
+  * `PsBDD.Int` holds audiences, statuses, `TPsBDDStepKind`,
+    `TPsBDDDocumentTarget`, `TPsBDDRunStart`, `IPsBDDDocument`,
+    `IPsBDDScenarioDocumentWriter`, `IPsBDDFeatureDocumentWriter`,
+    `IPsBDDScenario` and `TPsBDDStepCannotBeNil`.
+  * `PsBDD.Conversion.Int` holds `IPsBDDConversion`. It needs no other PsBDD
+    unit, so the PDF add-on uses nothing else.
+  * `PsBDD.Framework` keeps `TPsBDDScenario`, `TPsBDDRun` and `PSBDD_VERSION`.
+  * **To update:** add `PsBDD.Int` (and `PsBDD.Conversion.Int` for a conversion)
+    to the `uses` clause of every unit that names one of them, and to your
+    project file if it lists the PsBDD units. A compile error such as
+    `E2003 Undeclared identifier: 'IPsBDDScenario'` means the unit is missing.
 * **Custom `IPsBDDDocument` implementations need a new `WriteScenario`.** It is now
   `WriteScenario(const ATitle: string; const ADescription: string = '')`.
   Code that calls it with a title only still compiles. **To update:** add the

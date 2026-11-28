@@ -109,7 +109,7 @@ interface
 
 uses
   System.SysUtils, System.Classes,
-  PsBDD.Framework;
+  PsBDD.Int, PsBDD.Framework;
 
 type
   /// <summary>

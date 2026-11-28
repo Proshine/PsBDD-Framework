@@ -38,7 +38,7 @@ interface
 uses
   System.SysUtils, System.Classes,
   DUnitX.TestFramework,
-  PsBDD.Framework;
+  PsBDD.Conversion.Int, PsBDD.Int, PsBDD.Framework;
 
 type
   [TestFixture]

@@ -1,0 +1,51 @@
+<html>
+  <head>
+    <title>Scenario descriptions: textual requirements</title>
+  </head>
+  <body>
+    <h1>Scenario descriptions</h1>
+    <p>A scenario has a title, which says what the code does, but not why anyone wants it. After a few days away the steps alone may not remind the developer. A scenario can therefore carry a description, in the developer's own words, that the documents show under its heading, the way a feature already shows its description. This is the textual analysis of that feature, which is coded and passing (framework tests, 2026-11-26).</p>
+
+    <h2>Requirements</h2>
+    <ul>
+      <li>SCD001 A scenario shall be able to carry an optional description, in the developer's own words, that says why the scenario matters; the developer shall give it when the scenario begins, after its title and before its optional audiences.</li>
+      <li>SCD002 Every output document that the scenario's audiences reach shall show the description as a paragraph directly below the scenario's heading and above its steps, in the Markdown and HTML documents and, through the Markdown, in the PDF.</li>
+      <li>SCD003 A scenario without a description, or with a blank one, shall produce exactly the output it produced before descriptions existed, and a scenario begun without a description shall keep working unchanged.</li>
+      <li>SCD004 In a combined document the description shall not appear in the table of contents, which lists titles only, and the heading's number and anchor shall not change.</li>
+      <li>SCD005 A description shall be escaped like any other text of its format, so that its characters can never change the structure of the document.</li>
+      <li>SCD006 An output document written by the developer for another format shall be given the description together with the scenario's title, and shall decide how to show it.</li>
+    </ul>
+
+    <h2>Who uses it</h2>
+    <ul>
+      <li>[Actor] Developer</li>
+      <li>[Actor] Reader of the documents</li>
+    </ul>
+
+    <h2>What they do</h2>
+    <ul>
+      <li>[Use Case] Describe a scenario with its reason</li>
+      <li>[Use Case] Leave a scenario without a description</li>
+      <li>[Use Case] Read why a scenario matters</li>
+      <li>[Use Case] Show a description in my own output format</li>
+    </ul>
+
+    <h2>What the framework is made of</h2>
+    <ul>
+      <li>[Class] Scenario</li>
+      <li>[Class] Feature writer</li>
+      <li>[Class] Document</li>
+      <li>[Class] Table of contents</li>
+    </ul>
+
+    <h2>What happens when a scenario begins</h2>
+    <ul>
+      <li>[Action] Begin the scenario with a title and a description</li>
+      <li>[Action] Choose the documents the audiences reach</li>
+      <li>[Action] Write the heading</li>
+      <li>[Action] Write the description below the heading</li>
+      <li>[Action] Write the steps</li>
+      <li>[Action] Write the status</li>
+    </ul>
+  </body>
+</html>

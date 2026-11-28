@@ -189,6 +189,10 @@
   },
   "active": "964a7e83f25e596d",
   "lastOpenFiles": [
-    "Kanban.base"
+    "WorkingWithVisualParadigm.md",
+    "KanBan/Update VP model and diagrams.md",
+    "KanBan/Scenarios output a description as well as a title.md",
+    "Kanban.base",
+    "KanBan/Move interfaces to interface unit.md"
   ]
 }

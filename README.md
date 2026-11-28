@@ -111,7 +111,9 @@ library path. For PDF output, also add `AddOns\TMSPDF\Source`. Then follow the
 
 | Unit | Holds |
 |---|---|
-| `PsBDD.Framework` | The types, the interfaces, `TPsBDDScenario` and `TPsBDDRun` |
+| `PsBDD.Int` | The types and the interfaces |
+| `PsBDD.Conversion.Int` | `IPsBDDConversion`, the interface of a conversion made after the run |
+| `PsBDD.Framework` | `TPsBDDScenario` and `TPsBDDRun` |
 | `PsBDD.FeatureWriter` | `TPsBDDFeatureDocumentWriter`, which sends each write to the right documents |
 | `PsBDD.MarkdownDocument` | `TPsBDDMarkdownDocument`, the Markdown output |
 | `PsBDD.HTMLDocument` | `TPsBDDHTMLDocument`, the HTML output |
@@ -125,10 +127,39 @@ library path. For PDF output, also add `AddOns\TMSPDF\Source`. Then follow the
 | [Docs/PsBDDCustomerListWalkthrough.html](Docs/PsBDDCustomerListWalkthrough.html) | A step-by-step walkthrough, from a feature in plain words to a fixture and the documents it writes. Each line of code is linked to the output it produces. |
 | [Docs/PsBDDSimpleTestUML.html](Docs/PsBDDSimpleTestUML.html) | UML activity and sequence diagrams of one test run, from the project file to the saved document |
 | [Docs/Samples/CustomerListExample.md](Docs/Samples/CustomerListExample.md), [.html](Docs/Samples/CustomerListExample.html), [.pdf](Docs/Samples/CustomerListExample.pdf) | Sample output: one combined document in all three formats, with the preamble it starts with |
+| [Docs/WorkingWithVisualParadigm.md](Docs/WorkingWithVisualParadigm.md) | How the project is modeled: the Visual Paradigm edition, the folder layout, the import and export commands and the rules around them |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version, with breaking changes called out. The current version is 0.1.0. |
 
 GitHub shows `.html` files as source. To see the pages, download them and open
 them in a browser.
+
+## Modeling and the project board
+
+**Modeling.** The project is modeled in the Community Edition of
+[Visual Paradigm](https://www.visual-paradigm.com/) (VP), the edition this
+project uses. VP is a modeling application, not only a UML drawing tool: the
+requirements, the actors and use cases, the test cases and the design (class,
+activity and sequence diagrams) are elements of one model, so each can be traced
+to the others, and the diagrams are views of that model. It is kept in
+[`VP UML/PsBDD.vpp`](VP%20UML). A `.vpp` file is binary, so diagrams that are
+worth reading on GitHub are also kept as SVG in [`Docs/Diagrams`](Docs/Diagrams).
+
+**Working with Claude Code.** Claude Code can be taught how Visual Paradigm
+stores something by showing it an example. Make a small sample of what you want
+in Visual Paradigm, such as a diagram, a stereotype or a style, then export the
+project to XML (Visual Paradigm's command-line `ExportXML` tool does this
+without opening the program) and have Claude read the export. Claude then
+writes the same structure for new elements, and the result is imported into the
+model. It doesn't guess values it hasn't seen in an export, and it never edits
+the `.vpp` file itself. The rules for working with Visual Paradigm, from the
+edition's limits to the import and export commands, are in
+[Docs/WorkingWithVisualParadigm.md](Docs/WorkingWithVisualParadigm.md).
+
+**Project board.** [`Docs/KanBan`](Docs/KanBan) holds the project's task cards,
+one Markdown file each, with front matter for its status, type, priority and
+order. The folder is meant to be opened in [Obsidian](https://obsidian.md) with
+the Kanban Bases View plugin, which shows the cards as a board by status. The
+cards are plain Markdown, so they also read fine as files.
 
 ## Demo: ConverterRefactor
 
@@ -165,10 +196,13 @@ publish this demo.
 ## Repository layout
 
 ```
-Source/                      the framework (four units)
+Source/                      the framework (six units)
 AddOns/TMSPDF/Source/        optional PDF conversion (TMS FNC Core)
 Docs/                        developer guide, walkthrough and UML diagrams
+Docs/Diagrams/               diagrams as SVG
+Docs/KanBan/                 task cards for Obsidian (Kanban Bases View)
 Docs/Samples/                sample output, and the preamble used for it
+VP UML/                      the Visual Paradigm (Community Edition) model: requirements, use cases, design
 Tests/                       the framework's own tests (99, console runner)
 AddOns/TMSPDF/Tests/         the PDF add-on's tests (15)
 Demos/ConverterRefactor/     the demo application and its tests

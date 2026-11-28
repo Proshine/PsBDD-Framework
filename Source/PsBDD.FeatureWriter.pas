@@ -45,7 +45,7 @@ interface
 
 uses
   System.SysUtils, System.Generics.Collections,
-  PsBDD.Framework;
+  PsBDD.Int, PsBDD.Framework;
 
 type
   /// <summary>

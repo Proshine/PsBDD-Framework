@@ -1,0 +1,51 @@
+<html>
+  <head>
+    <title>Documents: textual requirements</title>
+  </head>
+  <body>
+    <h1>Documents</h1>
+    <p>The framework writes the features and scenarios and their results to documents, in Markdown and as an HTML page. A document is stand-alone or combined: a stand-alone document is replaced at every run, and a combined one collects every feature with numbered headings and a table of contents. This is the textual analysis of the feature, which is coded and passing (framework tests, 2026-11-26).</p>
+
+    <h2>Requirements</h2>
+    <ul>
+      <li>DOC001 The Markdown document and the HTML document shall hold the same content: a feature heading with its run time, status and description, the requirement, and each scenario with its description, steps and status.</li>
+      <li>DOC002 A stand-alone document shall replace its file at every run, and a combined document shall add to the existing file.</li>
+      <li>DOC003 A combined document shall number its feature and scenario headings, keep a table of contents between markers, continue the numbers across runs, and keep any text written by hand.</li>
+      <li>DOC004 Every text written to a document shall be escaped for its format, so that its characters can never change the structure of the document.</li>
+      <li>DOC005 A step introduced by And or But shall be nested under the step it continues, and a failed status shall show its message.</li>
+      <li>DOC006 A document shall be saved only when something was written to it, as UTF-8 without a byte order mark, and a missing folder shall be created.</li>
+      <li>DOC007 The HTML document shall be one page with a light and a dark theme, green for passed and red for failed, and shall put the table of contents on a page of its own when printed.</li>
+    </ul>
+
+    <h2>Who uses it</h2>
+    <ul>
+      <li>[Actor] Developer</li>
+      <li>[Actor] Reader of the documents</li>
+    </ul>
+
+    <h2>What they do</h2>
+    <ul>
+      <li>[Use Case] Write the documents of a feature</li>
+      <li>[Use Case] Replace a stand-alone document</li>
+      <li>[Use Case] Add a run to the combined document</li>
+      <li>[Use Case] Read the combined document</li>
+    </ul>
+
+    <h2>What the framework is made of</h2>
+    <ul>
+      <li>[Class] Markdown document</li>
+      <li>[Class] HTML document</li>
+      <li>[Class] Table of contents</li>
+      <li>[Class] Heading</li>
+    </ul>
+
+    <h2>What happens when a document is written</h2>
+    <ul>
+      <li>[Action] Open the document</li>
+      <li>[Action] Write the feature</li>
+      <li>[Action] Write a scenario</li>
+      <li>[Action] Write a step</li>
+      <li>[Action] Save the document</li>
+    </ul>
+  </body>
+</html>

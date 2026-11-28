@@ -1,0 +1,48 @@
+<html>
+  <head>
+    <title>Conversions and PDF: textual requirements</title>
+  </head>
+  <body>
+    <h1>Conversions and PDF</h1>
+    <p>Some outputs can only be made once every fixture has written its documents, such as a PDF made from the combined Markdown document. A conversion is registered in the project file and performed after the runner. The PDF add-on is one conversion; it needs TMS FNC Core, and the rest of the framework does not. This is the textual analysis of the feature, which is coded and passing (framework and add-on tests, 2026-11-26).</p>
+
+    <h2>Requirements</h2>
+    <ul>
+      <li>CNV001 A conversion shall be registered in the project file and shall be performed after the runner, in the order in which it was registered, each once; every conversion shall run even when another fails, and the errors shall be raised together, each starting with the description of its conversion.</li>
+      <li>CNV002 Conversions shall run only when the project file performs them, and never by themselves when the program ends.</li>
+      <li>CNV003 The PDF add-on shall convert the combined Markdown document into a PDF with a title, which is the file name by default, an author and page numbers.</li>
+      <li>CNV004 A combined PDF shall start with a table of contents page of links to the headings, shall put a preamble on a cover page before it, and shall show passed and failed in colour.</li>
+      <li>CNV005 A conversion of a Markdown file that does not exist shall raise a file-not-found error and write no PDF, and a missing folder for the PDF shall be created.</li>
+    </ul>
+
+    <h2>Who uses it</h2>
+    <ul>
+      <li>[Actor] Developer</li>
+      <li>[Actor] Reader of the documents</li>
+    </ul>
+
+    <h2>What they do</h2>
+    <ul>
+      <li>[Use Case] Convert the documents after the run</li>
+      <li>[Use Case] Make a PDF from the combined Markdown</li>
+      <li>[Use Case] Write my own conversion</li>
+      <li>[Use Case] Read the PDF</li>
+    </ul>
+
+    <h2>What the framework is made of</h2>
+    <ul>
+      <li>[Class] Conversion</li>
+      <li>[Class] PDF add-on</li>
+      <li>[Class] Run</li>
+    </ul>
+
+    <h2>What happens after the run</h2>
+    <ul>
+      <li>[Action] Register the conversion in the project file</li>
+      <li>[Action] Run the tests</li>
+      <li>[Action] Perform the conversions in order</li>
+      <li>[Action] Gather the errors and raise them together</li>
+      <li>[Action] Draw the PDF from the Markdown</li>
+    </ul>
+  </body>
+</html>

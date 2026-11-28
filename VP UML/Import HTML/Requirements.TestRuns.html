@@ -1,0 +1,45 @@
+<html>
+  <head>
+    <title>Test runs: textual requirements</title>
+  </head>
+  <body>
+    <h1>Test runs</h1>
+    <p>A test run is the test process. The framework remembers which combined documents the run has opened, so that every feature of the run lands in one document, and the developer decides once, in the project file, what happens to the document of the previous run. A combined document can also start with a preamble that introduces it. This is the textual analysis of the feature, which is coded and passing (framework tests, 2026-11-26).</p>
+
+    <h2>Requirements</h2>
+    <ul>
+      <li>RUN001 A test run shall decide, by its run start, what the first open of a combined document in the run does with an existing file: add to it, which is the default, delete it and start a new one, or rename it with its last write time and start a new one; the developer shall set it once, in the project file.</li>
+      <li>RUN002 Every later open of the same document in the run shall add to what the first open started; documents shall be recognised by their full path, ignoring case; and stand-alone documents shall not be affected.</li>
+      <li>RUN003 An archived document shall be renamed with its name, its last write time as year, month, day, hour, minute and second, and its extension, and a counter shall be added when that name is taken.</li>
+      <li>RUN004 A combined document may have a preamble, registered for its path in the project file, which shall be copied above the table of contents only when a new file is created, and the document shall do without it until the preamble file exists.</li>
+    </ul>
+
+    <h2>Who uses it</h2>
+    <ul>
+      <li>[Actor] Developer</li>
+    </ul>
+
+    <h2>What the developer does</h2>
+    <ul>
+      <li>[Use Case] Choose what a run does with the previous document</li>
+      <li>[Use Case] Keep the history of the runs</li>
+      <li>[Use Case] Introduce a combined document with a preamble</li>
+    </ul>
+
+    <h2>What the framework is made of</h2>
+    <ul>
+      <li>[Class] Run</li>
+      <li>[Class] Run start</li>
+      <li>[Class] Preamble</li>
+      <li>[Class] Archive</li>
+    </ul>
+
+    <h2>What happens when a document is opened in a run</h2>
+    <ul>
+      <li>[Action] Check whether the run has opened the document</li>
+      <li>[Action] Keep, delete or archive the existing file</li>
+      <li>[Action] Copy the preamble above the contents</li>
+      <li>[Action] Load the existing document</li>
+    </ul>
+  </body>
+</html>

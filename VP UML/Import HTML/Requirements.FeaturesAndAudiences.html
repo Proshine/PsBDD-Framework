@@ -1,0 +1,49 @@
+<html>
+  <head>
+    <title>Features and audiences: textual requirements</title>
+  </head>
+  <body>
+    <h1>Features and audiences</h1>
+    <p>A feature is what a fixture documents: a title, a description, a life-cycle status and the requirement it satisfies. The feature writer owns the documents of a feature and sends each write only to the documents whose audience applies, so that the business, the testers and the developer can each read what is meant for them. This is the textual analysis of the feature, which is coded and passing (framework tests, 2026-11-26).</p>
+
+    <h2>Requirements</h2>
+    <ul>
+      <li>AUD001 A feature shall have a title, a description, a life-cycle status (proposed, in development, implemented, accepted or deprecated) and, optionally, a requirement reference and the requirement's text.</li>
+      <li>AUD002 The feature, its requirement and its scenarios shall be written only to the documents whose audience (developer, tester, business or acceptance) is in the audiences of the feature.</li>
+      <li>AUD003 A scenario given its own audiences shall use them instead of the feature's, and shall reach the documents of those audiences even when they are outside the feature's.</li>
+      <li>AUD004 Documents of the same audience shall all receive the writes, in the order in which they were added.</li>
+      <li>AUD005 A document added after the writer is opened shall be opened at once, and closing the writer shall close every document, even when one fails, and shall raise the errors together.</li>
+    </ul>
+
+    <h2>Who uses it</h2>
+    <ul>
+      <li>[Actor] Developer</li>
+      <li>[Actor] Reader of the documents</li>
+    </ul>
+
+    <h2>What they do</h2>
+    <ul>
+      <li>[Use Case] Describe a feature and its requirement</li>
+      <li>[Use Case] Send a feature to the right documents</li>
+      <li>[Use Case] Give a scenario its own audiences</li>
+      <li>[Use Case] Close the documents of a feature</li>
+    </ul>
+
+    <h2>What the framework is made of</h2>
+    <ul>
+      <li>[Class] Feature</li>
+      <li>[Class] Feature writer</li>
+      <li>[Class] Audience</li>
+      <li>[Class] Document</li>
+    </ul>
+
+    <h2>What happens when a feature is written</h2>
+    <ul>
+      <li>[Action] Add the documents</li>
+      <li>[Action] Open every document</li>
+      <li>[Action] Choose the documents by audience</li>
+      <li>[Action] Write to the chosen documents</li>
+      <li>[Action] Close every document</li>
+    </ul>
+  </body>
+</html>

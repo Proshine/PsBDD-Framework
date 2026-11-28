@@ -22,7 +22,7 @@ uses
   Spring.Container,
   Spring.Mocking,
   DUnitX.TestFramework,
-  PsBDD.Framework,
+  PsBDD.Int, PsBDD.Framework,
   Dialogs.Int;
 
 type

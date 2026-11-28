@@ -45,7 +45,7 @@ interface
 uses
   System.SysUtils, System.Classes,
   DUnitX.TestFramework,
-  PsBDD.Framework, PsBDD.MarkdownDocument;
+  PsBDD.Int, PsBDD.Framework, PsBDD.MarkdownDocument;
 
 type
   [TestFixture]

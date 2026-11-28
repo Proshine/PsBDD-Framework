@@ -6,6 +6,10 @@ views:
     filters:
       and:
         - file.folder == "KanBan"
+    order:
+      - file.name
+      - priority
+      - completed
     sort:
       - property: file.name
         direction: ASC
@@ -31,6 +35,7 @@ views:
       note.status:
         - Backlog
         - In Review
+        - Done
     cardOrders:
       file.file: {}
       note.status: {}
@@ -39,4 +44,5 @@ views:
       note.status:
         In Review: orange
         Backlog: red
+        Done: blue
     groupByProperty: note.status

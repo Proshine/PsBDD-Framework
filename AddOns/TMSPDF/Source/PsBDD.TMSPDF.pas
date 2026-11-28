@@ -34,7 +34,7 @@ unit PsBDD.TMSPDF;
   and perform it after the runner:
 
     uses
-      PsBDD.Framework, PsBDD.TMSPDF;
+      PsBDD.Int, PsBDD.Framework, PsBDD.TMSPDF;
 
     begin
       TPsBDDRun.AddConversion(TPsBDDTMSPDFConversion.Create(
@@ -72,7 +72,7 @@ interface
 
 uses
   System.SysUtils,
-  PsBDD.Framework;
+  PsBDD.Conversion.Int;
 
 type
   /// <summary>

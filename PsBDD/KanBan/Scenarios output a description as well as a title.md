@@ -1,11 +1,11 @@
 ---
-status: In Review
+status: Done
 type: Feature
 priority: 1
 short_info: A scenario needs a description, not only a title.
 order: "01"
 parent:
-completed:
+completed: 2026-11-26
 ---
 
 **Raised 2026-11-25 by PsDBMigrator** (`P:\Sandbox\Projects\PsDBMigrator`), which paused at scenario 3 of its "Migration run" feature to do this first.
